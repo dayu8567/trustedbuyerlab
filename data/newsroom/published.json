@@ -289,6 +289,13 @@
       "publishedAt": "2026-11-25",
       "selectionBasis": "seasonal-editorial",
       "seasonalTopic": "air-fryers"
+    },
+    {
+      "productId": null,
+      "slug": "seasonal-space-heater-safety-cold-rooms-2026-11-07",
+      "publishedAt": "2026-11-28",
+      "selectionBasis": "seasonal-editorial",
+      "seasonalTopic": "fans-heaters"
     }
   ]
 }
