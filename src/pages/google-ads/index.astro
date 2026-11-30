@@ -1,5 +1,6 @@
 ---
 import AdsVerificationLayout from "../../layouts/AdsVerificationLayout.astro";
+import EmailAddress from "../../components/EmailAddress.astro";
 import { ADS_APP } from "../../data/adsVerification";
 
 const title = "星拓广告数据｜Google Ads 数据报表与分析工具";
@@ -21,7 +22,7 @@ const description =
       </p>
       <div class="ads-hero-meta">
         <span>运营主体：{ADS_APP.operator}</span>
-        <span>支持邮箱：{ADS_APP.email}</span>
+        <span>支持邮箱：<EmailAddress value={ADS_APP.email} /></span>
       </div>
     </div>
   </section>
@@ -148,7 +149,7 @@ const description =
         </div>
         <div class="ads-fact">
           <span>联系邮箱</span>
-          <strong><a href={`mailto:${ADS_APP.email}`}>{ADS_APP.email}</a></strong>
+          <strong><EmailAddress value={ADS_APP.email} /></strong>
         </div>
         <div class="ads-fact">
           <span>网站</span>

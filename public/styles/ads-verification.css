@@ -1,3 +1,11 @@
+.email-address {
+  overflow-wrap: anywhere;
+}
+
+.email-at::after {
+  content: "@";
+}
+
 .ads-container {
     width: min(1080px, calc(100% - 36px));
     margin-inline: auto;

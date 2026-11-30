@@ -1,5 +1,6 @@
 ---
 import { ADS_APP } from "../data/adsVerification";
+import EmailAddress from "./EmailAddress.astro";
 ---
 
 <footer class="ads-footer">
@@ -13,7 +14,7 @@ import { ADS_APP } from "../data/adsVerification";
         <p class="ads-footer-heading">政策与支持</p>
         <p><a href="/privacy/">隐私政策</a></p>
         <p><a href="/terms/">服务条款</a></p>
-        <p><a href={`mailto:${ADS_APP.email}`}>{ADS_APP.email}</a></p>
+        <p><EmailAddress value={ADS_APP.email} /></p>
       </div>
     </div>
     <p class="ads-footer-note">

@@ -1,5 +1,6 @@
 ---
 import AdsVerificationLayout from "../../layouts/AdsVerificationLayout.astro";
+import EmailAddress from "../../components/EmailAddress.astro";
 import { ADS_APP } from "../../data/adsVerification";
 
 const title = "服务条款｜星拓广告数据";
@@ -149,7 +150,7 @@ const description =
 
     <h2>十四、联系我们</h2>
     <p>运营主体：{ADS_APP.operator}</p>
-    <p>联系邮箱：<a href={`mailto:${ADS_APP.email}`}>{ADS_APP.email}</a></p>
+    <p>联系邮箱：<EmailAddress value={ADS_APP.email} /></p>
     <p>网站：<a href={ADS_APP.website}>{ADS_APP.website}</a></p>
     <p>首页：<a href="/google-ads/">{ADS_APP.home}</a></p>
     <p>隐私政策：<a href="/privacy/">{ADS_APP.privacy}</a></p>

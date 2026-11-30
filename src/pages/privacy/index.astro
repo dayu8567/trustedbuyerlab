@@ -1,5 +1,6 @@
 ---
 import AdsVerificationLayout from "../../layouts/AdsVerificationLayout.astro";
+import EmailAddress from "../../components/EmailAddress.astro";
 import { ADS_APP } from "../../data/adsVerification";
 
 const title = "隐私政策｜星拓广告数据";
@@ -25,7 +26,7 @@ const description =
     <h2>一、运营主体</h2>
     <p>本隐私政策适用于“{ADS_APP.name}”。</p>
     <p>运营主体：{ADS_APP.operator}</p>
-    <p>联系邮箱：<a href={`mailto:${ADS_APP.email}`}>{ADS_APP.email}</a></p>
+    <p>联系邮箱：<EmailAddress value={ADS_APP.email} /></p>
     <p>网站：<a href={ADS_APP.website}>{ADS_APP.website}</a></p>
 
     <h2>二、本政策适用范围</h2>
@@ -126,7 +127,7 @@ const description =
       </li>
       <li>
         通过
-        <a href={`mailto:${ADS_APP.email}`}>{ADS_APP.email}</a>
+        <EmailAddress value={ADS_APP.email} />
         请求查询、更正或删除相关数据；
       </li>
       <li>停止使用本服务并停止进一步的数据同步。</li>
@@ -163,7 +164,7 @@ const description =
 
     <h2>十三、联系我们</h2>
     <p>运营主体：{ADS_APP.operator}</p>
-    <p>联系邮箱：<a href={`mailto:${ADS_APP.email}`}>{ADS_APP.email}</a></p>
+    <p>联系邮箱：<EmailAddress value={ADS_APP.email} /></p>
     <p>网站：<a href={ADS_APP.website}>{ADS_APP.website}</a></p>
     <p>首页：<a href="/google-ads/">{ADS_APP.home}</a></p>
     <p>服务条款：<a href="/terms/">{ADS_APP.terms}</a></p>

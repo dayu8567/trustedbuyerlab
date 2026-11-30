@@ -1,0 +1,17 @@
+---
+interface Props {
+  value: string;
+}
+
+const { value } = Astro.props;
+const separator = value.indexOf("@");
+const local = separator > 0 ? value.slice(0, separator) : value;
+const domain = separator > 0 ? value.slice(separator + 1) : "";
+const spoken = separator > 0
+  ? `${local} at ${domain.replaceAll(".", " dot ")}`
+  : value;
+---
+
+<span class="email-address" aria-label={spoken}>
+  {local}<span class="email-at" aria-hidden="true"></span>{domain}
+</span>
