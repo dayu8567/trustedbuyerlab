@@ -303,6 +303,13 @@
       "publishedAt": "2026-11-29",
       "selectionBasis": "seasonal-editorial",
       "seasonalTopic": "coffee-makers"
+    },
+    {
+      "productId": null,
+      "slug": "seasonal-robot-vacuum-autumn-indoor-routine-2026-11-11",
+      "publishedAt": "2026-12-01",
+      "selectionBasis": "seasonal-editorial",
+      "seasonalTopic": "robot-vacuums"
     }
   ]
 }
