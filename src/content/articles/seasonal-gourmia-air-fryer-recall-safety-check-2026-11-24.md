@@ -1,8 +1,8 @@
 ---
 title: "Gourmia air fryer oven recall: safety checks for owners"
 description: "How to identify the recalled Gourmia 9-slice digital air fryer oven, stop using an affected unit, and find the official recall instructions."
-date: "2026-11-25"
-updatedAt: "2026-11-25"
+date: "2026-12-02"
+updatedAt: "2026-12-02"
 category: "kitchen-appliances"
 subcategory: "air-fryers"
 format: "how-to"
@@ -17,8 +17,8 @@ sources:
   - label: "CPSC: Gourmia recalls 9-slice digital air fryer ovens due to burn hazard"
     url: "https://www.cpsc.gov/Recalls/2027/Gourmia-Recalls-9-Slice-Digital-Air-Fryer-Ovens-Due-to-Burn-Hazard"
     publisher: "U.S. Consumer Product Safety Commission"
-  - label: "Lawsuit Alleges Gourmia Pressure Cooker Lid Opened Under Pressure - Wisevoter"
-    url: "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUEZMbm9udldoMTVmNkxKQnV4ZVk0dTJwb244WW92c0VLTmdCQ3dpTW5wNXBKZXdvQnBDQV9wQkphbmJ2Wmp4SE1zcjNMU2h2WTJianIxVXI0TkRqODFIYTYzdm9iTmFxN0x6MXlNZkFoRlJXemhtTUpfMi0zakF6QTNzbDZhVjA?oc=5"
+  - label: "Gourmia Faces Class Action Over Air Fryer Recall - Wisevoter"
+    url: "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU2NWTlo1NnloTGVDbTFoMTd0NHlUWDJnVGw5RGpWQ0J1U3lGZEUzQ3VLejljeld0ckstNndPcVpiNlpIYmdrbU5TNGNFQkVDRWdQTXFkMURhUHg2eVdEYVgwODljbGJKV1k0NXJYOC1XaHlHenJ0b0hzTmNua2lSZHNvUHZQR3Npc2NLTUFmSmtFZG40NVE?oc=5"
     publisher: "Wisevoter"
 automation:
   model: "deterministic-seasonal-editorial"
@@ -26,14 +26,15 @@ automation:
   contentMode: "trend-editorial"
   seasonalTopic: "air-fryers"
   editorialContext: "Recent national coverage has focused on a Gourmia air fryer oven recall tied to a burn hazard. The official CPSC notice identifies a specific model and UPC, so owners should check the label instead of assuming every air fryer is affected."
-  trendScannedAt: "2026-11-25T22:25:25.267Z"
-  trendScore: 8
+  trendScannedAt: "2026-12-02T11:44:24.674Z"
+  trendScore: 15
   trendItemCount: 1
   trendProviders: "Google News, Google Trends, Bing News"
   trendMatchedTerms:
+    - "air fryer recall"
     - "Gourmia"
 
-  generatedAt: "2026-11-25T22:25:25.267Z"
+  generatedAt: "2026-12-02T11:44:24.674Z"
 ---
 
 ## Why this matters now
@@ -42,9 +43,9 @@ Recent national coverage has focused on a Gourmia air fryer oven recall tied to 
 
 ## What is driving interest now
 
-Our newsroom scan on 2026-11-25 found 1 recent item matching Gourmia across Google News, Google Trends, Bing News. The topic was selected because it is both seasonally relevant and present in recent coverage.
+Our newsroom scan on 2026-12-02 found 1 recent item matching air fryer recall, Gourmia across Google News, Google Trends, Bing News. The topic was selected because it is both seasonally relevant and present in recent coverage.
 
-- [Lawsuit Alleges Gourmia Pressure Cooker Lid Opened Under Pressure - Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxOUEZMbm9udldoMTVmNkxKQnV4ZVk0dTJwb244WW92c0VLTmdCQ3dpTW5wNXBKZXdvQnBDQV9wQkphbmJ2Wmp4SE1zcjNMU2h2WTJianIxVXI0TkRqODFIYTYzdm9iTmFxN0x6MXlNZkFoRlJXemhtTUpfMi0zakF6QTNzbDZhVjA?oc=5) - Wisevoter
+- [Gourmia Faces Class Action Over Air Fryer Recall - Wisevoter](https://news.google.com/rss/articles/CBMilgFBVV95cUxPU2NWTlo1NnloTGVDbTFoMTd0NHlUWDJnVGw5RGpWQ0J1U3lGZEUzQ3VLejljeld0ckstNndPcVpiNlpIYmdrbU5TNGNFQkVDRWdQTXFkMURhUHg2eVdEYVgwODljbGJKV1k0NXJYOC1XaHlHenJ0b0hzTmNua2lSZHNvUHZQR3Npc2NLTUFmSmtFZG40NVE?oc=5) - Wisevoter
 
 These headlines inform topic selection and do not replace the official guidance linked below or constitute an endorsement of a product or claim.
 

@@ -310,6 +310,13 @@
       "publishedAt": "2026-12-01",
       "selectionBasis": "seasonal-editorial",
       "seasonalTopic": "robot-vacuums"
+    },
+    {
+      "productId": null,
+      "slug": "seasonal-gourmia-air-fryer-recall-safety-check-2026-11-24",
+      "publishedAt": "2026-12-02",
+      "selectionBasis": "seasonal-editorial",
+      "seasonalTopic": "air-fryers"
     }
   ]
 }
