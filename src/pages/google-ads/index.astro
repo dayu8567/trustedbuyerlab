@@ -3,9 +3,9 @@ import AdsVerificationLayout from "../../layouts/AdsVerificationLayout.astro";
 import EmailAddress from "../../components/EmailAddress.astro";
 import { ADS_APP } from "../../data/adsVerification";
 
-const title = "星拓广告数据｜Google Ads 数据报表与分析工具";
+const title = "Trusted Buyer Lab | Google Ads Reporting and Analytics";
 const description =
-  "星拓广告数据是广安市广安区星拓互联网信息服务部运营的 Google Ads 数据报表与分析工具，用于同步和分析用户授权的广告账户数据。";
+  "Trusted Buyer Lab is an internal Google Ads reporting and analytics tool that helps authorized users review campaign performance and optimize accounts they are permitted to manage.";
 ---
 
 <AdsVerificationLayout
@@ -16,167 +16,203 @@ const description =
   <section class="ads-hero">
     <div class="ads-container ads-hero-copy">
       <p class="ads-eyebrow">Google Ads reporting and analytics</p>
-      <h1>{ADS_APP.name}</h1>
+      <h1>Trusted Buyer Lab</h1>
       <p class="ads-hero-lead">
-        用于 Google Ads 广告数据同步、报表与效果分析的内部数据工具
+        An internal Google Ads reporting and analytics tool for authorized
+        advertising operators.
+      </p>
+      <p class="ads-public-note">
+        <strong>No sign-in is required to view this public information page.</strong>
+        Sign-in and Google OAuth consent are required only when an authorized
+        user chooses to connect a Google Ads account and use the reporting
+        features.
       </p>
       <div class="ads-hero-meta">
-        <span>运营主体：{ADS_APP.operator}</span>
-        <span>支持邮箱：<EmailAddress value={ADS_APP.email} /></span>
+        <span>Operator: {ADS_APP.operator}</span>
+        <span>Support: <EmailAddress value={ADS_APP.email} /></span>
       </div>
     </div>
   </section>
 
   <section class="ads-section">
     <div class="ads-container ads-content">
-      <h2>品牌介绍</h2>
+      <h2>Application purpose</h2>
       <p>
-        {ADS_APP.name}是由{ADS_APP.operator}运营的 Google Ads
-        数据管理和分析工具。
+        Trusted Buyer Lab is a Google Ads data reporting and analytics tool
+        operated by {ADS_APP.operator}.
       </p>
       <p>
-        本工具用于将用户明确授权的 Google Ads 经理账户及其关联广告账户中的广告数据同步到内部报表系统，帮助授权的广告运营人员查看广告表现、分析数据并优化广告账户。
+        The application helps authorized users synchronize and review campaign
+        and performance data from Google Ads accounts they are permitted to
+        manage. It is used to produce reports, analyze advertising performance,
+        and support account optimization decisions.
       </p>
+
+      <h2>Core features</h2>
+      <div class="ads-feature-grid" style="margin-top: 24px;">
+        <article class="ads-feature">
+          <h3>Google Ads data synchronization</h3>
+          <p>
+            Synchronize campaigns, ad groups, keywords, and performance data
+            from Google Ads accounts the authorized user can access.
+          </p>
+        </article>
+        <article class="ads-feature">
+          <h3>Performance reporting</h3>
+          <p>
+            Summarize impressions, clicks, cost, conversions, and related
+            metrics in advertising performance reports.
+          </p>
+        </article>
+        <article class="ads-feature">
+          <h3>Account analysis</h3>
+          <p>
+            Review account performance for a user-selected date range and
+            identify opportunities to improve campaigns and keywords.
+          </p>
+        </article>
+        <article class="ads-feature">
+          <h3>Permission-aware access</h3>
+          <p>
+            Only users who have explicitly authorized the application and have
+            access to the relevant Google Ads account can view its data.
+          </p>
+        </article>
+      </div>
     </div>
   </section>
 
   <section class="ads-section alt">
-    <div class="ads-container">
-      <div class="ads-content">
-        <h2>主要功能</h2>
-      </div>
-      <div class="ads-feature-grid">
-        <article class="ads-feature">
-          <h3>1. 广告数据同步</h3>
-          <p>
-            同步用户有权管理的 Google Ads
-            账户中的广告系列、广告组、关键词和广告效果数据。
-          </p>
-        </article>
-        <article class="ads-feature">
-          <h3>2. 广告效果报表</h3>
-          <p>
-            汇总展示展示次数、点击次数、花费和转化等指标，生成广告效果报表。
-          </p>
-        </article>
-        <article class="ads-feature">
-          <h3>3. 账户分析</h3>
-          <p>
-            根据用户主动选择的账户和日期范围，查看广告表现并分析优化方向。
-          </p>
-        </article>
-        <article class="ads-feature">
-          <h3>4. 访问权限管理</h3>
-          <p>
-            只有经过用户明确授权并拥有相应 Google Ads
-            账户权限的人员，才能查看相关广告数据。
-          </p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="ads-section">
     <div class="ads-container ads-content">
-      <h2>Google 账号授权说明</h2>
-      <p>我们不会要求用户提供 Google 账号密码。</p>
+      <h2>Google account authorization</h2>
       <p>
-        用户通过 Google OAuth 明确授权后，本工具才能访问用户有权管理的
-        Google Ads 数据。授权范围仅用于广告数据同步、报表和分析。
+        Trusted Buyer Lab never asks users to provide their Google password.
+        Access is granted through Google OAuth only after the user reviews and
+        approves the requested {ADS_APP.scope} permission.
       </p>
       <p>
-        用户可以通过
+        The authorization is used only to provide the Google Ads reporting,
+        synchronization, and analysis features described on this page. Users
+        may revoke access at any time from the
         <a
           href={ADS_APP.permissions}
           rel="noopener noreferrer"
-          target="_blank">Google 账号权限页面</a
-        >
-        随时撤销授权。
+          target="_blank">Google Account permissions page</a
+        >.
       </p>
 
-      <h2>使用哪些数据</h2>
-      <p>经用户授权后，本工具可能访问：</p>
+      <h2>Google user data we access</h2>
+      <p>After a user provides explicit authorization, the application may access:</p>
       <ul>
-        <li>Google Ads 客户账户 ID</li>
-        <li>广告系列、广告组和关键词数据</li>
-        <li>展示次数、点击次数、花费和转化数据</li>
-        <li>生成广告报表和进行账户分析所需的其他 Google Ads 数据</li>
+        <li>Google Ads customer account identifiers;</li>
+        <li>Campaign, ad group, and keyword data;</li>
+        <li>Impressions, clicks, cost, conversions, and related performance metrics;</li>
+        <li>Basic account settings and other Google Ads data needed to generate reports and analyze account performance.</li>
       </ul>
       <p>
-        本工具不访问 Gmail、Google Drive 或其他与 Google Ads
-        报表无关的数据。
+        The application does not access Gmail, Google Drive, Google Calendar,
+        or other Google services unrelated to Google Ads reporting.
       </p>
 
-      <h2>数据用途</h2>
-      <p>Google Ads 数据仅用于：</p>
+      <h2>How Google user data is used</h2>
+      <p>Google Ads data is used only to:</p>
       <ul>
-        <li>生成用户请求的广告效果报表</li>
-        <li>分析广告系列、广告组和关键词表现</li>
-        <li>为授权用户提供广告账户优化建议</li>
-        <li>维护本工具与 Google Ads 账户之间的数据同步</li>
+        <li>generate reports requested by an authorized user;</li>
+        <li>analyze campaign, ad group, and keyword performance;</li>
+        <li>provide account analysis and optimization insights to authorized users;</li>
+        <li>maintain synchronization between the application and the authorized Google Ads account;</li>
+        <li>troubleshoot technical faults and protect the security of the service.</li>
       </ul>
       <p>
-        我们不会出售或出租 Google
-        用户数据，也不会将上述数据用于与广告数据报表和分析无关的目的。
+        We do not sell, rent, or trade Google user data. We do not use Google
+        user data for personalized advertising, retargeting, creditworthiness,
+        lending, identity verification, or any purpose unrelated to the
+        reporting and analytics features described here.
+      </p>
+    </div>
+  </section>
+
+  <section class="ads-section">
+    <div class="ads-container ads-content">
+      <h2>Google API compliance</h2>
+      <p>
+        Trusted Buyer Lab's use and transfer to any other application of
+        information received from Google APIs adheres to the
+        <a
+          href="https://developers.google.com/terms/api-services-user-data-policy"
+          rel="noopener noreferrer"
+          target="_blank">Google API Services User Data Policy</a
+        >, including the Limited Use requirements.
+      </p>
+      <p>
+        Google user data is not used to create, train, improve, or fine-tune
+        generalized artificial intelligence or machine learning models. Human
+        personnel do not read Google user data except when the user has given
+        affirmative consent for specific data, when necessary for security
+        investigations, or when required by law.
+      </p>
+      <p>
+        The application does not use Google APIs or Google user data to create,
+        generate, distribute, or facilitate non-consensual intimate imagery
+        (NCII), unlawful surveillance, fraud, impersonation, or other harmful
+        or illegal content.
       </p>
 
-      <h2>用户范围</h2>
+      <h2>Authorized users</h2>
       <p>
-        本工具目前仅供本公司授权的广告运营人员内部使用，不向公众提供
-        Google Ads 账户代理登录或代理管理服务。
+        The application is currently used by authorized advertising operations
+        personnel and by users who are permitted to manage the relevant Google
+        Ads accounts. It is not offered as a public Google Ads login or account
+        proxy service.
       </p>
 
-      <h2>数据安全与保留</h2>
+      <h2>Security and retention</h2>
       <p>
-        Google Ads 数据通过 HTTPS
-        加密传输，并保存在访问权限受限的环境中。相关数据默认保留不超过
-        180 天；超过期限后自动删除或匿名化处理。
+        Google Ads data is transmitted over HTTPS and stored in an access-
+        controlled environment. Google Ads reporting data is retained for no
+        more than 180 days, after which it is deleted or anonymized unless a
+        longer retention period is required by law or a documented security
+        need.
       </p>
       <p>
-        用户撤销授权或要求删除数据后，我们会在 30
-        天内停止访问并删除授权数据，法律要求继续保留的信息除外。
+        After a user revokes authorization or requests deletion, we stop
+        accessing the relevant account and delete authorization data within 30
+        days, except for information that must be retained to comply with legal,
+        audit, or security obligations.
       </p>
     </div>
   </section>
 
   <section class="ads-section alt">
     <div class="ads-container ads-content">
-      <h2>运营主体和联系方式</h2>
+      <h2>Operator and contact details</h2>
       <div class="ads-fact-grid">
         <div class="ads-fact">
-          <span>运营主体</span>
+          <span>Operator</span>
           <strong>{ADS_APP.operator}</strong>
         </div>
         <div class="ads-fact">
-          <span>联系邮箱</span>
+          <span>Support email</span>
           <strong><EmailAddress value={ADS_APP.email} /></strong>
         </div>
         <div class="ads-fact">
-          <span>网站</span>
+          <span>Website</span>
           <strong><a href={ADS_APP.website}>{ADS_APP.website}</a></strong>
         </div>
         <div class="ads-fact">
-          <span>OAuth 权限范围</span>
+          <span>Google OAuth scope</span>
           <strong>{ADS_APP.scope}</strong>
         </div>
       </div>
+
       <div class="ads-callout">
         <p>
-          隐私政策：<a href="/privacy/">{ADS_APP.privacy}</a>
+          Privacy Policy: <a href="/privacy/">{ADS_APP.privacy}</a>
         </p>
         <p>
-          服务条款：<a href="/terms/">{ADS_APP.terms}</a>
+          Terms of Service: <a href="/terms/">{ADS_APP.terms}</a>
         </p>
       </div>
-
-      <h2>English summary</h2>
-      <p lang="en">
-        This page describes {ADS_APP.name}, an internal Google Ads reporting
-        and analytics tool operated by {ADS_APP.operator}. Users explicitly
-        authorize access through Google OAuth. The tool uses Google Ads data
-        only to provide reporting, performance analysis, and account
-        optimization for authorized users.
-      </p>
     </div>
   </section>
 </AdsVerificationLayout>

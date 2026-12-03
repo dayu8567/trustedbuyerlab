@@ -124,11 +124,11 @@ node scripts/qa.mjs
 
 Public, server-rendered verification pages are available at:
 
-- `/google-ads/` — 星拓广告数据 tool overview and Google data usage
+- `/google-ads/` — Trusted Buyer Lab Google Ads tool overview and Google data usage
 - `/privacy/` — Google Ads data privacy policy
-- `/terms/` — service terms
+- `/terms/` — Terms of Service
 
-The pages share the logo asset at `/brand/xingtuo-ads-mark.svg` and are included
+The pages share the logo asset at `/brand/trusted-buyer-lab-mark.svg` and are included
 in the sitemap. Cloudflare redirects extensionless requests without a trailing
 slash to the canonical trailing-slash URLs.
 
