@@ -317,6 +317,13 @@
       "publishedAt": "2026-12-02",
       "selectionBasis": "seasonal-editorial",
       "seasonalTopic": "air-fryers"
+    },
+    {
+      "productId": null,
+      "slug": "seasonal-air-purifier-filter-closed-window-check-2026-11-13",
+      "publishedAt": "2026-12-03",
+      "selectionBasis": "seasonal-editorial",
+      "seasonalTopic": "air-purifiers"
     }
   ]
 }

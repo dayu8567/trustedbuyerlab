@@ -1,8 +1,8 @@
 ---
 title: "Air purifier filter checks for closed-window season"
 description: "What to inspect on an air purifier before autumn and winter keep windows closed, including filters, airflow, placement, and maintenance records."
-date: "2026-11-13"
-updatedAt: "2026-11-13"
+date: "2026-12-03"
+updatedAt: "2026-12-03"
 category: "air-climate"
 subcategory: "air-purifiers"
 format: "how-to"
@@ -23,10 +23,15 @@ sources:
 automation:
   model: "deterministic-seasonal-editorial"
   promptVersion: "seasonal-editorial-v1"
-  contentMode: "seasonal-editorial"
+  contentMode: "trend-editorial"
   seasonalTopic: "air-purifiers"
   editorialContext: "Colder weather often means less ventilation through open windows. That makes filter condition, airflow, and room placement more important for households that rely on an air purifier."
-  generatedAt: "2026-11-13T20:26:51.760Z"
+  trendScannedAt: "2026-12-03T15:48:09.905Z"
+  trendScore: 0
+  trendItemCount: 0
+  trendProviders: "Google News, Google Trends, Bing News"
+
+  generatedAt: "2026-12-03T15:48:09.905Z"
 ---
 
 ## Why this matters now
