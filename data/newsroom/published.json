@@ -324,6 +324,24 @@
       "publishedAt": "2026-12-03",
       "selectionBasis": "seasonal-editorial",
       "seasonalTopic": "air-purifiers"
+    },
+    {
+      "productId": "I-KS0424OG_8881078894797_47894006530253",
+      "slug": "price-watch-i-ks0424og-8881078894797-47894006530253-2026-12-04",
+      "price": 99.99,
+      "currency": "USD",
+      "publishedAt": "2026-12-04",
+      "selectionBasis": "discount",
+      "seasonalTopic": "dishwashers"
+    },
+    {
+      "productId": "I-KS0451WH_8881078894797_47894006563021",
+      "slug": "price-watch-i-ks0451wh-8881078894797-47894006563021-2026-12-04",
+      "price": 99.99,
+      "currency": "USD",
+      "publishedAt": "2026-12-04",
+      "selectionBasis": "discount",
+      "seasonalTopic": "dishwashers"
     }
   ]
 }
