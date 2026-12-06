@@ -1,8 +1,8 @@
 ---
 title: "Gourmia air fryer oven recall: safety checks for owners"
 description: "How to identify the recalled Gourmia 9-slice digital air fryer oven, stop using an affected unit, and find the official recall instructions."
-date: "2026-12-02"
-updatedAt: "2026-12-02"
+date: "2026-12-06"
+updatedAt: "2026-12-06"
 category: "kitchen-appliances"
 subcategory: "air-fryers"
 format: "how-to"
@@ -17,24 +17,23 @@ sources:
   - label: "CPSC: Gourmia recalls 9-slice digital air fryer ovens due to burn hazard"
     url: "https://www.cpsc.gov/Recalls/2027/Gourmia-Recalls-9-Slice-Digital-Air-Fryer-Ovens-Due-to-Burn-Hazard"
     publisher: "U.S. Consumer Product Safety Commission"
-  - label: "Gourmia Faces Class Action Over Air Fryer Recall - Wisevoter"
-    url: "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU2NWTlo1NnloTGVDbTFoMTd0NHlUWDJnVGw5RGpWQ0J1U3lGZEUzQ3VLejljeld0ckstNndPcVpiNlpIYmdrbU5TNGNFQkVDRWdQTXFkMURhUHg2eVdEYVgwODljbGJKV1k0NXJYOC1XaHlHenJ0b0hzTmNua2lSZHNvUHZQR3Npc2NLTUFmSmtFZG40NVE?oc=5"
-    publisher: "Wisevoter"
+  - label: "Gourmia Recalls 175,951 Air Fryer Ovens Sold at Target for About $150 After 57 Reports of Doors Closing and 40 Burn Incidents - NewsBreak: Local News & Alerts"
+    url: "https://news.google.com/rss/articles/CBMimgJBVV95cUxPXzRVTWNaYTlaVEZ4aWlfNUpvVmtxUkJmUllIXzE1UUY4Uk5RSy1qc1NMQmJsVTllMlREd0Y3d3htUmdOWHNEMXNCLUNRd3Z5TFFLUmRaWjRaZWRONDFUY0pMbnA3dC10MHNvY3NtN1pCbnlVY3lJTmNjMVFTd0ZWYV9yeWwwTWpBT2VUMnRVNk83RXEwYnlsRlhnVDdhLXM5YXhyR01uazJsbGtWRVFRVFJDMUhvMXdENHpRa19naWlVN1NIZC1MUjk0aVd1dDBTN1JXalRqQXpTMDZfZlBhUXNMX01TWXNYRzFVSHNweFc5U1QxaHZXVVFUNlZnYW0tTHBlVUY3b0tPSVdDbmtvekF1S0pMcXJMRkE?oc=5"
+    publisher: "NewsBreak: Local News & Alerts"
 automation:
   model: "deterministic-seasonal-editorial"
   promptVersion: "seasonal-editorial-v1"
   contentMode: "trend-editorial"
   seasonalTopic: "air-fryers"
   editorialContext: "Recent national coverage has focused on a Gourmia air fryer oven recall tied to a burn hazard. The official CPSC notice identifies a specific model and UPC, so owners should check the label instead of assuming every air fryer is affected."
-  trendScannedAt: "2026-12-02T11:44:24.674Z"
-  trendScore: 15
+  trendScannedAt: "2026-12-06T21:14:00.938Z"
+  trendScore: 12
   trendItemCount: 1
   trendProviders: "Google News, Google Trends, Bing News"
   trendMatchedTerms:
-    - "air fryer recall"
     - "Gourmia"
 
-  generatedAt: "2026-12-02T11:44:24.674Z"
+  generatedAt: "2026-12-06T21:14:00.938Z"
 ---
 
 ## Why this matters now
@@ -43,9 +42,9 @@ Recent national coverage has focused on a Gourmia air fryer oven recall tied to 
 
 ## What is driving interest now
 
-Our newsroom scan on 2026-12-02 found 1 recent item matching air fryer recall, Gourmia across Google News, Google Trends, Bing News. The topic was selected because it is both seasonally relevant and present in recent coverage.
+Our newsroom scan on 2026-12-06 found 1 recent item matching Gourmia across Google News, Google Trends, Bing News. The topic was selected because it is both seasonally relevant and present in recent coverage.
 
-- [Gourmia Faces Class Action Over Air Fryer Recall - Wisevoter](https://news.google.com/rss/articles/CBMilgFBVV95cUxPU2NWTlo1NnloTGVDbTFoMTd0NHlUWDJnVGw5RGpWQ0J1U3lGZEUzQ3VLejljeld0ckstNndPcVpiNlpIYmdrbU5TNGNFQkVDRWdQTXFkMURhUHg2eVdEYVgwODljbGJKV1k0NXJYOC1XaHlHenJ0b0hzTmNua2lSZHNvUHZQR3Npc2NLTUFmSmtFZG40NVE?oc=5) - Wisevoter
+- [Gourmia Recalls 175,951 Air Fryer Ovens Sold at Target for About $150 After 57 Reports of Doors Closing and 40 Burn Incidents - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMimgJBVV95cUxPXzRVTWNaYTlaVEZ4aWlfNUpvVmtxUkJmUllIXzE1UUY4Uk5RSy1qc1NMQmJsVTllMlREd0Y3d3htUmdOWHNEMXNCLUNRd3Z5TFFLUmRaWjRaZWRONDFUY0pMbnA3dC10MHNvY3NtN1pCbnlVY3lJTmNjMVFTd0ZWYV9yeWwwTWpBT2VUMnRVNk83RXEwYnlsRlhnVDdhLXM5YXhyR01uazJsbGtWRVFRVFJDMUhvMXdENHpRa19naWlVN1NIZC1MUjk0aVd1dDBTN1JXalRqQXpTMDZfZlBhUXNMX01TWXNYRzFVSHNweFc5U1QxaHZXVVFUNlZnYW0tTHBlVUY3b0tPSVdDbmtvekF1S0pMcXJMRkE?oc=5) - NewsBreak: Local News & Alerts
 
 These headlines inform topic selection and do not replace the official guidance linked below or constitute an endorsement of a product or claim.
 
