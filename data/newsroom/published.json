@@ -356,6 +356,13 @@
       "publishedAt": "2026-12-08",
       "selectionBasis": "seasonal-editorial",
       "seasonalTopic": "air-fryers"
+    },
+    {
+      "productId": null,
+      "slug": "seasonal-gourmia-air-fryer-recall-safety-check-2026-11-24",
+      "publishedAt": "2026-12-09",
+      "selectionBasis": "seasonal-editorial",
+      "seasonalTopic": "air-fryers"
     }
   ]
 }
