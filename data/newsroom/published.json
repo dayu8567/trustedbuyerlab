@@ -370,6 +370,15 @@
       "publishedAt": "2026-12-10",
       "selectionBasis": "seasonal-editorial",
       "seasonalTopic": "refrigerators"
+    },
+    {
+      "productId": "8878909227214_48607773065422",
+      "slug": "price-watch-8878909227214-48607773065422-2026-12-11",
+      "price": 139.99,
+      "currency": "USD",
+      "publishedAt": "2026-12-11",
+      "selectionBasis": "discount",
+      "seasonalTopic": "dryers"
     }
   ]
 }
