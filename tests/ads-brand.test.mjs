@@ -97,3 +97,21 @@ test("dedicated verification URL uses self-contained navigation", async () => {
   assert.match(privacy, /canonicalPath="\/trusted-buyer-lab-app\/privacy\/"/);
   assert.match(terms, /canonicalPath="\/trusted-buyer-lab-app\/terms\/"/);
 });
+
+test("Google OAuth connection entry and functions are present", async () => {
+  const homepage = await read("src/pages/google-ads/index.astro");
+  const connectPage = await read(
+    "src/pages/trusted-buyer-lab-app/connect/index.astro",
+  );
+  const startFunction = await read("functions/oauth/start.js");
+  const callbackFunction = await read("functions/oauth/callback.js");
+  const reportFunction = await read("functions/oauth/report.js");
+
+  assert.match(homepage, /href="\/trusted-buyer-lab-app\/connect\/"/);
+  assert.match(connectPage, /Connect Google Ads/);
+  assert.match(connectPage, /href="\/oauth\/start"/);
+  assert.match(startFunction, /accounts\.google\.com\/o\/oauth2\/v2\/auth/);
+  assert.match(startFunction, /www\.googleapis\.com\/auth\/adwords/);
+  assert.match(callbackFunction, /customers:listAccessibleCustomers/);
+  assert.match(reportFunction, /googleAds:search/);
+});

@@ -124,6 +124,27 @@
     color: var(--ink);
   }
 
+  .ads-action-button {
+    display: inline-flex;
+    min-height: 48px;
+    margin-top: 24px;
+    padding: 0 20px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--ink);
+    border-radius: 6px;
+    background: var(--ink);
+    color: white;
+    font-size: 16px;
+    font-weight: 800;
+    text-decoration: none;
+  }
+
+  .ads-action-button:hover {
+    border-color: var(--teal-dark);
+    background: var(--teal-dark);
+  }
+
   .ads-hero-meta {
     display: flex;
     flex-wrap: wrap;

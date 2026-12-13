@@ -1,0 +1,71 @@
+---
+import AdsVerificationLayout from "../../../layouts/AdsVerificationLayout.astro";
+import EmailAddress from "../../../components/EmailAddress.astro";
+import { ADS_APP } from "../../../data/adsVerification";
+
+const title = "Connect Google Ads | Trusted Buyer Lab";
+const description =
+  "Connect a Google Ads account to Trusted Buyer Lab and review accessible accounts and recent performance.";
+---
+
+<AdsVerificationLayout
+  title={title}
+  description={description}
+  canonicalPath="/trusted-buyer-lab-app/connect/"
+  homePath="/trusted-buyer-lab-app/"
+  privacyPath="/trusted-buyer-lab-app/privacy/"
+  termsPath="/trusted-buyer-lab-app/terms/"
+>
+  <header class="ads-legal-head">
+    <div class="ads-container">
+      <h1>Connect Google Ads</h1>
+      <p>
+        Authorize Trusted Buyer Lab to access the Google Ads accounts you are
+        permitted to manage.
+      </p>
+    </div>
+  </header>
+
+  <section class="ads-container ads-legal">
+    <h2>What will be shared</h2>
+    <p>
+      Trusted Buyer Lab requests access to the Google Ads API using the
+      <code>{ADS_APP.scope}</code> permission. We use it to list accessible
+      customer accounts and show advertising performance metrics.
+    </p>
+    <p>
+      The application does not request access to Gmail, Google Drive, Google
+      Calendar, or unrelated Google services. We never ask for your Google
+      password.
+    </p>
+
+    <div class="ads-callout">
+      <p>
+        <strong>Public page:</strong> this connection page can be viewed without
+        signing in. Google OAuth authorization begins only after you click the
+        button below.
+      </p>
+    </div>
+
+    <a class="ads-action-button" href="/oauth/start">
+      Connect Google Ads
+    </a>
+
+    <h2>What happens next</h2>
+    <ol>
+      <li>Google displays its own OAuth consent page.</li>
+      <li>The consent page identifies the application as Trusted Buyer Lab.</li>
+      <li>You review and approve the requested Google Ads permission.</li>
+      <li>The application displays accessible customer accounts and recent metrics.</li>
+    </ol>
+
+    <h2>Privacy and support</h2>
+    <p>
+      Read our <a href="/trusted-buyer-lab-app/privacy/">Privacy Policy</a> for
+      details about data use, retention, and deletion. You can revoke access at
+      any time from
+      <a href={ADS_APP.permissions}>Google Account permissions</a>.
+    </p>
+    <p>Support: <EmailAddress value={ADS_APP.email} /></p>
+  </section>
+</AdsVerificationLayout>
