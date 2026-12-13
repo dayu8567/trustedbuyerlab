@@ -44,6 +44,18 @@ const description =
     <p>
       Website: <a href={ADS_APP.website}>{ADS_APP.website}</a>
     </p>
+    <div class="ads-callout">
+      <p><strong>Quick disclosure summary</strong></p>
+      <p>
+        We collect Google Ads account and performance data only after an
+        authorized user grants OAuth consent. We use that data only to provide
+        reporting, performance analysis, and account-optimization features. We
+        do not sell it or use it for personalized advertising, credit decisions,
+        unlawful surveillance, or generalized AI/ML training. Google Ads
+        reporting data is retained for no more than 180 days. Users can revoke
+        access and request deletion at any time.
+      </p>
+    </div>
 
     <h2>2. Google user data and OAuth authorization</h2>
     <p>
@@ -150,6 +162,15 @@ const description =
         target="_blank"
         rel="noopener noreferrer">Google API Services User Data Policy</a
       >, including the Limited Use requirements.
+    </p>
+    <p>
+      The application also complies with the
+      <a
+        href="https://developers.google.com/terms"
+        target="_blank"
+        rel="noopener noreferrer">Google APIs Terms of Service</a
+      >
+      and applicable Google Ads API policies.
     </p>
     <p>
       Google user data is used only to provide or improve user-facing features
@@ -295,6 +316,35 @@ const description =
       unauthorized disclosure or deletion. Users may also have the right to
       complain to a competent data protection authority.
     </p>
+
+    <h3>How to delete your data</h3>
+    <ol>
+      <li>
+        Revoke the application's access through the
+        <a
+          href={ADS_APP.permissions}
+          target="_blank"
+          rel="noopener noreferrer">Google Account permissions page</a
+        >.
+      </li>
+      <li>
+        Email <EmailAddress value={ADS_APP.email} /> with the subject
+        "Google Ads Data Deletion Request."
+      </li>
+      <li>
+        Include the Google Ads customer ID or the email address used for the
+        authorization so we can locate the relevant records.
+      </li>
+      <li>
+        We may request limited information to verify the request and prevent
+        unauthorized deletion.
+      </li>
+      <li>
+        We will stop accessing the account immediately after revocation and
+        delete authorization and reporting data within 30 days, except where a
+        legal or security retention obligation applies.
+      </li>
+    </ol>
 
     <h2>15. Children's privacy</h2>
     <p>

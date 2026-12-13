@@ -1,6 +1,7 @@
 ---
 import AdsFooter from "../components/AdsFooter.astro";
 import AdsHeader from "../components/AdsHeader.astro";
+import { ADS_APP } from "../data/adsVerification";
 import BaseLayout from "./BaseLayout.astro";
 
 interface Props {
@@ -27,6 +28,7 @@ const { title, description, canonicalPath } = Astro.props;
     rel="stylesheet"
     href="/styles/ads-verification.css"
   />
+  <meta slot="head" name="application-name" content={ADS_APP.name} />
   <AdsHeader slot="header" />
   <AdsFooter slot="footer" />
   <slot />

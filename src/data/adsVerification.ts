@@ -10,5 +10,5 @@ export const ADS_APP = {
   permissions: "https://myaccount.google.com/permissions",
   scope: "https://www.googleapis.com/auth/adwords",
   projectId: "429532275527",
-  effectiveDate: "December 3, 2026",
+  effectiveDate: "December 13, 2026",
 } as const;
