@@ -15,7 +15,7 @@ const {
   termsPath = "/terms/",
 } = Astro.props;
 
-const title = "Trusted Buyer Lab | Google Ads Reporting and Analytics";
+const title = "Trusted Buyer Lab";
 const description =
   "Trusted Buyer Lab is an internal Google Ads reporting and analytics tool that helps authorized users review campaign performance and optimize accounts they are permitted to manage.";
 const privacyUrl = new URL(privacyPath, ADS_APP.website).href;
@@ -35,14 +35,14 @@ const termsUrl = new URL(termsPath, ADS_APP.website).href;
       <p class="ads-eyebrow">Google Ads reporting and analytics</p>
       <h1>Trusted Buyer Lab</h1>
       <p class="ads-hero-lead">
-        An internal Google Ads reporting and analytics tool for authorized
-        advertising operators.
+        Purpose: an internal Google Ads reporting and analytics tool for
+        authorized advertising operators.
       </p>
       <p class="ads-public-note">
-        <strong>No sign-in is required to view this public information page.</strong>
-        Sign-in and Google OAuth consent are required only when an authorized
-        user chooses to connect a Google Ads account and use the reporting
-        features.
+        <strong>Public application information.</strong> This page is available
+        without an account. An authorized operator connects an advertising
+        account only inside the optional reporting product, after reviewing and
+        granting Google OAuth access.
       </p>
       <div class="ads-hero-meta">
         <span>Operator: {ADS_APP.operator}</span>
@@ -121,11 +121,11 @@ const termsUrl = new URL(termsPath, ADS_APP.website).href;
 
   <section class="ads-section alt">
     <div class="ads-container ads-content">
-      <h2>Google account authorization</h2>
+      <h2>Permission and data use</h2>
       <p>
         Trusted Buyer Lab never asks users to provide their Google password.
-        Access is granted through Google OAuth only after the user reviews and
-        approves the requested {ADS_APP.scope} permission.
+        Account data is accessed through Google OAuth only after an authorized
+        operator reviews and approves the requested {ADS_APP.scope} permission.
       </p>
       <p>
         The authorization is used only to provide the Google Ads reporting,

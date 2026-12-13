@@ -31,7 +31,9 @@ test("all verification pages contain required legal and contact facts", async ()
   }
 
   const homepage = await read("src/pages/google-ads/index.astro");
-  assert.match(homepage, /No sign-in is required/);
+  assert.match(homepage, /const title = "Trusted Buyer Lab"/);
+  assert.match(homepage, /Public application information/);
+  assert.match(homepage, /without an account/);
   assert.match(homepage, /Public application identity/);
   assert.match(homepage, /Google OAuth consent name/);
   assert.match(homepage, /Purpose:/);
