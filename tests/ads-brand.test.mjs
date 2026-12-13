@@ -73,6 +73,14 @@ test("brand verification pages are present in the sitemap", async () => {
   }
 });
 
+test("support email is rendered as a single unbroken address", async () => {
+  const component = await read("src/components/EmailAddress.astro");
+  const styles = await read("public/styles/ads-verification.css");
+  assert.match(component, /aria-hidden="true">@<\/span>/);
+  assert.match(styles, /\.email-address\s*\{[^}]*white-space:\s*nowrap/s);
+  assert.doesNotMatch(styles, /\.email-at::after/);
+});
+
 test("dedicated verification URL uses self-contained navigation", async () => {
   const homepage = await read(
     "src/pages/trusted-buyer-lab-app/index.astro",

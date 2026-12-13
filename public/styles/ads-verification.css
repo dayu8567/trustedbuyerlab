@@ -1,9 +1,10 @@
 .email-address {
-  overflow-wrap: anywhere;
+  white-space: nowrap;
+  overflow-wrap: normal;
 }
 
-.email-at::after {
-  content: "@";
+.email-at {
+  white-space: nowrap;
 }
 
 .ads-container {
