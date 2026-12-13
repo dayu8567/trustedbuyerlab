@@ -1,10 +1,22 @@
 ---
 import { ADS_APP } from "../data/adsVerification";
+
+interface Props {
+  homePath?: string;
+  privacyPath?: string;
+  termsPath?: string;
+}
+
+const {
+  homePath = "/google-ads/",
+  privacyPath = "/privacy/",
+  termsPath = "/terms/",
+} = Astro.props;
 ---
 
 <header class="ads-header">
   <div class="ads-container ads-header-inner">
-    <a class="ads-brand" href="/google-ads/" aria-label={`${ADS_APP.name} home`}>
+    <a class="ads-brand" href={homePath} aria-label={`${ADS_APP.name} home`}>
       <img
         src="/brand/trusted-buyer-lab-mark.svg"
         width="42"
@@ -18,9 +30,9 @@ import { ADS_APP } from "../data/adsVerification";
       </span>
     </a>
     <nav class="ads-nav" aria-label="Verification page navigation">
-      <a href="/google-ads/">Overview</a>
-      <a href="/privacy/">Privacy Policy</a>
-      <a href="/terms/">Terms of Service</a>
+      <a href={homePath}>Overview</a>
+      <a href={privacyPath}>Privacy Policy</a>
+      <a href={termsPath}>Terms of Service</a>
     </nav>
   </div>
 </header>

@@ -3,15 +3,32 @@ import AdsVerificationLayout from "../../layouts/AdsVerificationLayout.astro";
 import EmailAddress from "../../components/EmailAddress.astro";
 import { ADS_APP } from "../../data/adsVerification";
 
+interface Props {
+  canonicalPath?: string;
+  privacyPath?: string;
+  termsPath?: string;
+}
+
+const {
+  canonicalPath = "/google-ads/",
+  privacyPath = "/privacy/",
+  termsPath = "/terms/",
+} = Astro.props;
+
 const title = "Trusted Buyer Lab | Google Ads Reporting and Analytics";
 const description =
   "Trusted Buyer Lab is an internal Google Ads reporting and analytics tool that helps authorized users review campaign performance and optimize accounts they are permitted to manage.";
+const privacyUrl = new URL(privacyPath, ADS_APP.website).href;
+const termsUrl = new URL(termsPath, ADS_APP.website).href;
 ---
 
 <AdsVerificationLayout
   title={title}
   description={description}
-  canonicalPath="/google-ads/"
+  canonicalPath={canonicalPath}
+  homePath={canonicalPath}
+  privacyPath={privacyPath}
+  termsPath={termsPath}
 >
   <section class="ads-hero">
     <div class="ads-container ads-hero-copy">
@@ -236,10 +253,10 @@ const description =
 
       <div class="ads-callout">
         <p>
-          Privacy Policy: <a href="/privacy/">{ADS_APP.privacy}</a>
+          Privacy Policy: <a href={privacyPath}>{privacyUrl}</a>
         </p>
         <p>
-          Terms of Service: <a href="/terms/">{ADS_APP.terms}</a>
+          Terms of Service: <a href={termsPath}>{termsUrl}</a>
         </p>
       </div>
     </div>

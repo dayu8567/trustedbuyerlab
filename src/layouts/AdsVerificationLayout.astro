@@ -8,9 +8,19 @@ interface Props {
   title: string;
   description: string;
   canonicalPath: string;
+  homePath?: string;
+  privacyPath?: string;
+  termsPath?: string;
 }
 
-const { title, description, canonicalPath } = Astro.props;
+const {
+  title,
+  description,
+  canonicalPath,
+  homePath = "/google-ads/",
+  privacyPath = "/privacy/",
+  termsPath = "/terms/",
+} = Astro.props;
 ---
 
 <BaseLayout
@@ -29,7 +39,16 @@ const { title, description, canonicalPath } = Astro.props;
     href="/styles/ads-verification.css"
   />
   <meta slot="head" name="application-name" content={ADS_APP.name} />
-  <AdsHeader slot="header" />
-  <AdsFooter slot="footer" />
+  <AdsHeader
+    slot="header"
+    homePath={homePath}
+    privacyPath={privacyPath}
+    termsPath={termsPath}
+  />
+  <AdsFooter
+    slot="footer"
+    privacyPath={privacyPath}
+    termsPath={termsPath}
+  />
   <slot />
 </BaseLayout>

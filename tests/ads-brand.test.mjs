@@ -59,7 +59,30 @@ test("all verification pages contain required legal and contact facts", async ()
 
 test("brand verification pages are present in the sitemap", async () => {
   const sitemap = await read("src/pages/sitemap.xml.ts");
-  for (const path of ["/google-ads/", "/privacy/", "/terms/"]) {
+  for (const path of [
+    "/google-ads/",
+    "/privacy/",
+    "/terms/",
+    "/trusted-buyer-lab-app/",
+    "/trusted-buyer-lab-app/privacy/",
+    "/trusted-buyer-lab-app/terms/",
+  ]) {
     assert.match(sitemap, new RegExp(path.replaceAll("/", "\\/")));
   }
+});
+
+test("dedicated verification URL uses self-contained navigation", async () => {
+  const homepage = await read(
+    "src/pages/trusted-buyer-lab-app/index.astro",
+  );
+  const privacy = await read(
+    "src/pages/trusted-buyer-lab-app/privacy/index.astro",
+  );
+  const terms = await read(
+    "src/pages/trusted-buyer-lab-app/terms/index.astro",
+  );
+
+  assert.match(homepage, /canonicalPath="\/trusted-buyer-lab-app\/"/);
+  assert.match(privacy, /canonicalPath="\/trusted-buyer-lab-app\/privacy\/"/);
+  assert.match(terms, /canonicalPath="\/trusted-buyer-lab-app\/terms\/"/);
 });

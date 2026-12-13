@@ -3,15 +3,32 @@ import AdsVerificationLayout from "../../layouts/AdsVerificationLayout.astro";
 import EmailAddress from "../../components/EmailAddress.astro";
 import { ADS_APP } from "../../data/adsVerification";
 
+interface Props {
+  canonicalPath?: string;
+  homePath?: string;
+  termsPath?: string;
+}
+
+const {
+  canonicalPath = "/privacy/",
+  homePath = "/google-ads/",
+  termsPath = "/terms/",
+} = Astro.props;
+
 const title = "Privacy Policy | Trusted Buyer Lab Google Ads Tool";
 const description =
   "Learn how Trusted Buyer Lab collects, uses, stores, shares, retains, and deletes Google user data when an authorized user connects a Google Ads account.";
+const homeUrl = new URL(homePath, ADS_APP.website).href;
+const termsUrl = new URL(termsPath, ADS_APP.website).href;
 ---
 
 <AdsVerificationLayout
   title={title}
   description={description}
-  canonicalPath="/privacy/"
+  canonicalPath={canonicalPath}
+  homePath={homePath}
+  privacyPath={canonicalPath}
+  termsPath={termsPath}
 >
   <header class="ads-legal-head">
     <div class="ads-container">
@@ -27,7 +44,7 @@ const description =
     <p>
       This Privacy Policy applies to Trusted Buyer Lab's Google Ads reporting and
       analytics tool, its public information page at
-      <a href="/google-ads/">{ADS_APP.home}</a>, and the related privacy and
+      <a href={homePath}>{homeUrl}</a>, and the related privacy and
       terms pages.
     </p>
     <p>
@@ -366,7 +383,7 @@ const description =
     <p>Operator: {ADS_APP.operator}</p>
     <p>Privacy contact: <EmailAddress value={ADS_APP.email} /></p>
     <p>Website: <a href={ADS_APP.website}>{ADS_APP.website}</a></p>
-    <p>Application information: <a href="/google-ads/">{ADS_APP.home}</a></p>
-    <p>Terms of Service: <a href="/terms/">{ADS_APP.terms}</a></p>
+    <p>Application information: <a href={homePath}>{homeUrl}</a></p>
+    <p>Terms of Service: <a href={termsPath}>{termsUrl}</a></p>
   </section>
 </AdsVerificationLayout>

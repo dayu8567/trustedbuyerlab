@@ -3,15 +3,32 @@ import AdsVerificationLayout from "../../layouts/AdsVerificationLayout.astro";
 import EmailAddress from "../../components/EmailAddress.astro";
 import { ADS_APP } from "../../data/adsVerification";
 
+interface Props {
+  canonicalPath?: string;
+  homePath?: string;
+  privacyPath?: string;
+}
+
+const {
+  canonicalPath = "/terms/",
+  homePath = "/google-ads/",
+  privacyPath = "/privacy/",
+} = Astro.props;
+
 const title = "Terms of Service | Trusted Buyer Lab Google Ads Tool";
 const description =
   "Terms governing access to the Trusted Buyer Lab Google Ads reporting and analytics tool, including account authorization, permitted use, data protection, and Google API compliance.";
+const homeUrl = new URL(homePath, ADS_APP.website).href;
+const privacyUrl = new URL(privacyPath, ADS_APP.website).href;
 ---
 
 <AdsVerificationLayout
   title={title}
   description={description}
-  canonicalPath="/terms/"
+  canonicalPath={canonicalPath}
+  homePath={homePath}
+  privacyPath={privacyPath}
+  termsPath={canonicalPath}
 >
   <header class="ads-legal-head">
     <div class="ads-container">
@@ -32,7 +49,7 @@ const description =
     <p>
       The service is operated by {ADS_APP.operator}. By accessing or using the
       service, you agree to these Terms and our
-      <a href="/privacy/">Privacy Policy</a>. If you do not agree, do not use the
+      <a href={privacyPath}>Privacy Policy</a>. If you do not agree, do not use the
       service.
     </p>
 
@@ -132,7 +149,7 @@ const description =
     <p>
       Our collection, use, storage, sharing, retention, and deletion of Google
       user data are described in the
-      <a href="/privacy/">Privacy Policy</a>. By using the service, you acknowledge
+      <a href={privacyPath}>Privacy Policy</a>. By using the service, you acknowledge
       that you have reviewed the Privacy Policy.
     </p>
     <p>
@@ -243,7 +260,7 @@ const description =
     <p>Operator: {ADS_APP.operator}</p>
     <p>Support email: <EmailAddress value={ADS_APP.email} /></p>
     <p>Website: <a href={ADS_APP.website}>{ADS_APP.website}</a></p>
-    <p>Application information: <a href="/google-ads/">{ADS_APP.home}</a></p>
-    <p>Privacy Policy: <a href="/privacy/">{ADS_APP.privacy}</a></p>
+    <p>Application information: <a href={homePath}>{homeUrl}</a></p>
+    <p>Privacy Policy: <a href={privacyPath}>{privacyUrl}</a></p>
   </section>
 </AdsVerificationLayout>

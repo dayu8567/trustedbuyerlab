@@ -1,6 +1,16 @@
 ---
 import { ADS_APP } from "../data/adsVerification";
 import EmailAddress from "./EmailAddress.astro";
+
+interface Props {
+  privacyPath?: string;
+  termsPath?: string;
+}
+
+const {
+  privacyPath = "/privacy/",
+  termsPath = "/terms/",
+} = Astro.props;
 ---
 
 <footer class="ads-footer">
@@ -12,8 +22,8 @@ import EmailAddress from "./EmailAddress.astro";
       </div>
       <div>
         <p class="ads-footer-heading">Policies and support</p>
-        <p><a href="/privacy/">Privacy Policy</a></p>
-        <p><a href="/terms/">Terms of Service</a></p>
+        <p><a href={privacyPath}>Privacy Policy</a></p>
+        <p><a href={termsPath}>Terms of Service</a></p>
         <p><EmailAddress value={ADS_APP.email} /></p>
       </div>
     </div>
