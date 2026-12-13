@@ -120,6 +120,49 @@ async function waitFor(check, { timeoutMs, intervalMs = 10_000, label }) {
   throw new Error(`${label} timed out: ${JSON.stringify(lastValue)}`);
 }
 
+async function purgeVerificationCache() {
+  const files = [
+    `https://${zoneName}/google-ads/`,
+    `https://${zoneName}/privacy/`,
+    `https://${zoneName}/terms/`,
+    `https://${zoneName}/trusted-buyer-lab-app/`,
+    `https://${zoneName}/trusted-buyer-lab-app/privacy/`,
+    `https://${zoneName}/trusted-buyer-lab-app/terms/`,
+    ...hostnames.flatMap((hostname) => [
+      `https://${hostname}/google-ads/`,
+      `https://${hostname}/privacy/`,
+      `https://${hostname}/terms/`,
+      `https://${hostname}/trusted-buyer-lab-app/`,
+      `https://${hostname}/trusted-buyer-lab-app/privacy/`,
+      `https://${hostname}/trusted-buyer-lab-app/terms/`,
+    ]),
+  ];
+  try {
+    const response = await api("POST", `/zones/${zoneId}/purge_cache`, {
+      files: [...new Set(files)],
+    });
+    console.log(
+      `Purged ${new Set(files).size} verification URLs from Cloudflare cache.`,
+    );
+    return {
+      success: true,
+      id: response.id,
+      files: [...new Set(files)],
+    };
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+    console.error(`Cloudflare cache purge failed: ${message}`);
+    console.log(
+      `::warning title=Cloudflare cache purge failed::${message.replaceAll("\n", " ")}`,
+    );
+    return {
+      success: false,
+      error: message,
+      files: [...new Set(files)],
+    };
+  }
+}
+
 function deployProduction() {
   const executable = process.platform === "win32" ? "npx.cmd" : "npx";
   const deployment = spawnSync(
@@ -208,6 +251,7 @@ try {
     label: "WWW production hostname",
   });
 
+  const cachePurge = await purgeVerificationCache();
   const result = {
     success: true,
     releasedAt: new Date().toISOString(),
@@ -217,6 +261,7 @@ try {
     originalRecords,
     apex: await verifyUrl(`https://${zoneName}/`),
     www: await verifyUrl(`https://www.${zoneName}/`),
+    cachePurge,
   };
   await writeFile(reportPath, `${JSON.stringify(result, null, 2)}\n`, "utf8");
   console.log(
