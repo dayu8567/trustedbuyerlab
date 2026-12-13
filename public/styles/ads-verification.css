@@ -106,6 +106,21 @@
     font-size: 20px;
   }
 
+  .ads-public-note {
+    max-width: 760px;
+    margin: 22px 0 0;
+    padding: 16px 18px;
+    border-left: 4px solid var(--gold);
+    background: #fff9e8;
+    color: var(--ink-2);
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .ads-public-note strong {
+    color: var(--ink);
+  }
+
   .ads-hero-meta {
     display: flex;
     flex-wrap: wrap;

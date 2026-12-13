@@ -1,6 +1,16 @@
 ---
 import { ADS_APP } from "../data/adsVerification";
 import EmailAddress from "./EmailAddress.astro";
+
+interface Props {
+  privacyPath?: string;
+  termsPath?: string;
+}
+
+const {
+  privacyPath = "/privacy/",
+  termsPath = "/terms/",
+} = Astro.props;
 ---
 
 <footer class="ads-footer">
@@ -11,14 +21,16 @@ import EmailAddress from "./EmailAddress.astro";
         <p>{ADS_APP.operator}</p>
       </div>
       <div>
-        <p class="ads-footer-heading">政策与支持</p>
-        <p><a href="/privacy/">隐私政策</a></p>
-        <p><a href="/terms/">服务条款</a></p>
+        <p class="ads-footer-heading">Policies and support</p>
+        <p><a href={privacyPath}>Privacy Policy</a></p>
+        <p><a href={termsPath}>Terms of Service</a></p>
         <p><EmailAddress value={ADS_APP.email} /></p>
       </div>
     </div>
     <p class="ads-footer-note">
-      © 2026 {ADS_APP.operator}。Google Ads 是 Google LLC 的商标。{ADS_APP.name}为独立运营的数据工具。
+      © 2026 {ADS_APP.operator}. Google Ads is a trademark of Google LLC.
+      {ADS_APP.name} is an independently operated analytics tool and is not
+      endorsed by Google.
     </p>
   </div>
 </footer>
