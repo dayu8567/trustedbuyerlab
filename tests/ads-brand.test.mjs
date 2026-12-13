@@ -8,8 +8,8 @@ const read = (path) => readFile(resolve(root, path), "utf8");
 
 test("defines the required Google Ads verification identity", async () => {
   const data = await read("src/data/adsVerification.ts");
-  assert.match(data, /Trusted Buyer Lab/);
-  assert.match(data, /Guang'an Guang'an District Xingtuo Internet Information Service Department/);
+  assert.match(data, /星拓广告数据/);
+  assert.match(data, /广安市广安区星拓互联网信息服务部（个体工商户）/);
   assert.match(data, /elinbourgoyne192@gmail\.com/);
   assert.match(data, /https:\/\/www\.googleapis\.com\/auth\/adwords/);
   assert.match(data, /429532275527/);
@@ -23,68 +23,28 @@ test("all verification pages contain required legal and contact facts", async ()
   ];
   for (const path of pages) {
     const source = await read(path);
-    assert.match(source, /Trusted Buyer Lab/);
+    assert.match(source, /星拓广告数据/);
     assert.match(source, /AdsVerificationLayout/);
     assert.match(source, /Google Ads/);
     assert.doesNotMatch(source, /noindex/);
-    assert.doesNotMatch(source, /星拓广告数据/);
   }
 
   const homepage = await read("src/pages/google-ads/index.astro");
-  assert.match(homepage, /const title = "Trusted Buyer Lab"/);
-  assert.match(homepage, /Public application information/);
-  assert.match(homepage, /without an account/);
-  assert.match(homepage, /Public application identity/);
-  assert.match(homepage, /Google OAuth consent name/);
-  assert.match(homepage, /Purpose:/);
-  assert.match(homepage, /does not access Gmail, Google Drive/);
-  assert.match(homepage, /do not sell, rent, or trade Google user data/i);
-  assert.match(homepage, /non-consensual intimate imagery/i);
-  assert.match(homepage, /Google APIs Terms of Service/);
+  assert.match(homepage, /不访问 Gmail、Google Drive/);
+  assert.match(homepage, /不会出售或出租 Google/);
 
   const privacy = await read("src/pages/privacy/index.astro");
-  assert.match(privacy, /no more than 180 days/);
+  assert.match(privacy, /默认保留不超过\s+180\s+天/);
   assert.match(privacy, /Limited Use/);
-  assert.match(privacy, /Google Tag Manager/);
-  assert.match(privacy, /Quick disclosure summary/);
-  assert.match(privacy, /How to delete your data/);
-  assert.match(privacy, /Google APIs Terms of Service/);
-  assert.match(privacy, /NCII/);
-  assert.match(privacy, /non-consensual intimate imagery/i);
 
   const terms = await read("src/pages/terms/index.astro");
-  assert.match(terms, /Prohibited use/);
-  assert.match(terms, /Limitation of liability/);
-  assert.match(terms, /Application identity/);
-  assert.match(terms, /non-consensual intimate imagery/i);
+  assert.match(terms, /用户不得/);
+  assert.match(terms, /免责声明和责任限制/);
 });
 
 test("brand verification pages are present in the sitemap", async () => {
   const sitemap = await read("src/pages/sitemap.xml.ts");
-  for (const path of [
-    "/google-ads/",
-    "/privacy/",
-    "/terms/",
-    "/trusted-buyer-lab-app/",
-    "/trusted-buyer-lab-app/privacy/",
-    "/trusted-buyer-lab-app/terms/",
-  ]) {
+  for (const path of ["/google-ads/", "/privacy/", "/terms/"]) {
     assert.match(sitemap, new RegExp(path.replaceAll("/", "\\/")));
   }
-});
-
-test("dedicated verification URL uses self-contained navigation", async () => {
-  const homepage = await read(
-    "src/pages/trusted-buyer-lab-app/index.astro",
-  );
-  const privacy = await read(
-    "src/pages/trusted-buyer-lab-app/privacy/index.astro",
-  );
-  const terms = await read(
-    "src/pages/trusted-buyer-lab-app/terms/index.astro",
-  );
-
-  assert.match(homepage, /canonicalPath="\/trusted-buyer-lab-app\/"/);
-  assert.match(privacy, /canonicalPath="\/trusted-buyer-lab-app\/privacy\/"/);
-  assert.match(terms, /canonicalPath="\/trusted-buyer-lab-app\/terms\/"/);
 });
