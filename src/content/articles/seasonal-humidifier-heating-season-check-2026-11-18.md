@@ -1,8 +1,8 @@
 ---
 title: "How to get a humidifier ready for heating season"
 description: "A practical autumn checklist for cleaning, inspecting, and placing a home humidifier before indoor heating starts running more often."
-date: "2026-11-18"
-updatedAt: "2026-11-18"
+date: "2026-12-13"
+updatedAt: "2026-12-13"
 category: "air-climate"
 subcategory: "humidifiers"
 format: "how-to"
@@ -26,12 +26,12 @@ automation:
   contentMode: "trend-editorial"
   seasonalTopic: "humidifiers"
   editorialContext: "Heating season often makes indoor air feel drier and keeps windows closed for longer periods. A humidifier can be useful, but it needs a clean start and careful placement."
-  trendScannedAt: "2026-11-18T21:21:19.992Z"
+  trendScannedAt: "2026-12-13T05:10:30.592Z"
   trendScore: 0
   trendItemCount: 0
-  trendProviders: "Google Trends, Bing News"
+  trendProviders: "Google News, Google Trends, Bing News"
 
-  generatedAt: "2026-11-18T21:21:19.992Z"
+  generatedAt: "2026-12-13T05:10:30.592Z"
 ---
 
 ## Why this matters now

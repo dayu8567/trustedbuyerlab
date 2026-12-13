@@ -379,6 +379,13 @@
       "publishedAt": "2026-12-12",
       "selectionBasis": "daily-snapshot",
       "seasonalTopic": "dryers"
+    },
+    {
+      "productId": null,
+      "slug": "seasonal-humidifier-heating-season-check-2026-11-18",
+      "publishedAt": "2026-12-13",
+      "selectionBasis": "seasonal-editorial",
+      "seasonalTopic": "humidifiers"
     }
   ]
 }
