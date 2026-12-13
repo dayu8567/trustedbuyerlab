@@ -1,9 +1,11 @@
 .email-address {
+  display: inline;
   white-space: nowrap;
   overflow-wrap: normal;
 }
 
 .email-at {
+  display: inline;
   white-space: nowrap;
 }
 
@@ -228,7 +230,7 @@
     background: white;
   }
 
-  .ads-fact span {
+  .ads-fact > span {
     display: block;
     color: var(--muted);
     font-size: 12px;

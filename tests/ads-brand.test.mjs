@@ -78,6 +78,7 @@ test("support email is rendered as a single unbroken address", async () => {
   const styles = await read("public/styles/ads-verification.css");
   assert.match(component, /aria-hidden="true">@<\/span>/);
   assert.match(styles, /\.email-address\s*\{[^}]*white-space:\s*nowrap/s);
+  assert.match(styles, /\.ads-fact > span\s*\{/);
   assert.doesNotMatch(styles, /\.email-at::after/);
 });
 
