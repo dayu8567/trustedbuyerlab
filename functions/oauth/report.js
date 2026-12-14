@@ -54,6 +54,36 @@ async function listAccessibleCustomers(accessToken, config) {
   );
 }
 
+async function listManagedCustomers(accessToken, config) {
+  if (!config.loginCustomerId) return [];
+  const query =
+    "SELECT customer_client.id, customer_client.descriptive_name, customer_client.currency_code, customer_client.status, customer_client.manager, customer_client.level FROM customer_client WHERE customer_client.status = 'ENABLED'";
+  const response = await fetch(
+    `https://googleads.googleapis.com/${config.apiVersion}/customers/${encodeURIComponent(config.loginCustomerId)}/googleAds:search`,
+    {
+      method: "POST",
+      headers: googleAdsHeaders(accessToken, config),
+      body: JSON.stringify({ query }),
+    },
+  );
+  const payload = await response.json();
+  if (!response.ok) {
+    throw new Error(
+      payload?.error?.message ||
+        "Unable to list customer accounts linked to the manager account.",
+    );
+  }
+  return (payload.results || [])
+    .map((row) => row.customerClient)
+    .filter((customer) => customer?.id)
+    .sort(
+      (left, right) =>
+        Number(left.level || 0) - Number(right.level || 0) ||
+        String(left.id).localeCompare(String(right.id)),
+    )
+    .map((customer) => String(customer.id));
+}
+
 async function searchCustomer(query, customerId, accessToken, config, useLoginCustomerId) {
   const response = await fetch(
     `https://googleads.googleapis.com/${config.apiVersion}/customers/${encodeURIComponent(customerId)}/googleAds:search`,
@@ -181,9 +211,22 @@ export const onRequestGet = async ({ request, env }) => {
       session.refreshToken,
       config,
     );
-    const customerIds = await listAccessibleCustomers(accessToken, config);
+    const accessibleCustomerIds = await listAccessibleCustomers(
+      accessToken,
+      config,
+    );
+    let managedCustomerIds = await listManagedCustomers(accessToken, config);
+    managedCustomerIds = managedCustomerIds.filter(
+      (customerId) => customerId !== config.loginCustomerId,
+    );
+    const reportingCustomerIds = [
+      ...(config.loginCustomerId ? [config.loginCustomerId] : []),
+      ...(managedCustomerIds.length
+        ? managedCustomerIds
+        : accessibleCustomerIds),
+    ];
     const accounts = await Promise.all(
-      customerIds.slice(0, 10).map((customerId) =>
+      [...new Set(reportingCustomerIds)].slice(0, 10).map((customerId) =>
         fetchAccountSummary(customerId, accessToken, config),
       ),
     );
