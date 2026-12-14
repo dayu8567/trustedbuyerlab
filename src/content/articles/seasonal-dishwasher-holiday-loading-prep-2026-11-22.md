@@ -1,8 +1,8 @@
 ---
 title: "Dishwasher prep for holiday cooking and cleanup"
 description: "A pre-holiday dishwasher check covering filters, spray arms, loading habits, cycles, and the items that should stay out of the machine."
-date: "2026-11-22"
-updatedAt: "2026-11-22"
+date: "2026-12-14"
+updatedAt: "2026-12-14"
 category: "kitchen-appliances"
 subcategory: "dishwashers"
 format: "how-to"
@@ -17,36 +17,23 @@ sources:
   - label: "ENERGY STAR: Dishwashers"
     url: "https://www.energystar.gov/products/dishwashers"
     publisher: "ENERGY STAR"
-  - label: "Should You Repair or Replace Your Broken Dishwasher? - Consumer Reports"
-    url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZVJOSF9XWVAzRlE4STNWM3dXZ2VrTnpWZS1uclYzMFNkMTUzc0MwbERfdm84ZlhQVnBqc2Z1cHBIOW5Jc2NxeGgtbmczNjVZZlgtZHBCbTByXzlLSDdzQnlDZmxDS3V2SVVjUG1oTC1SbFA3c29vYU5wdllXVkNBam9zUUtmSElaT2s0WDF5SVZxbVNXM1Y1R3pqZndWbVQ0R1c0ZDdWXzNUZmZwbW1fdmhhZFJlSjlvS3lB?oc=5"
-    publisher: "Consumer Reports"
 automation:
   model: "deterministic-seasonal-editorial"
   promptVersion: "seasonal-editorial-v1"
   contentMode: "trend-editorial"
   seasonalTopic: "dishwashers"
   editorialContext: "Holiday cooking creates more dishes, serving pieces, and cookware than a normal weekday. A short check now can prevent a preventable backup during the busiest cleanup of the season."
-  trendScannedAt: "2026-11-22T01:09:37.100Z"
-  trendScore: 8
-  trendItemCount: 1
+  trendScannedAt: "2026-12-14T04:20:44.227Z"
+  trendScore: 0
+  trendItemCount: 0
   trendProviders: "Google News, Google Trends, Bing News"
-  trendMatchedTerms:
-    - "dishwasher"
 
-  generatedAt: "2026-11-22T01:09:37.100Z"
+  generatedAt: "2026-12-14T04:20:44.227Z"
 ---
 
 ## Why this matters now
 
 Holiday cooking creates more dishes, serving pieces, and cookware than a normal weekday. A short check now can prevent a preventable backup during the busiest cleanup of the season.
-
-## What is driving interest now
-
-Our newsroom scan on 2026-11-22 found 1 recent item matching dishwasher across Google News, Google Trends, Bing News. The topic was selected because it is both seasonally relevant and present in recent coverage.
-
-- [Should You Repair or Replace Your Broken Dishwasher? - Consumer Reports](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZVJOSF9XWVAzRlE4STNWM3dXZ2VrTnpWZS1uclYzMFNkMTUzc0MwbERfdm84ZlhQVnBqc2Z1cHBIOW5Jc2NxeGgtbmczNjVZZlgtZHBCbTByXzlLSDdzQnlDZmxDS3V2SVVjUG1oTC1SbFA3c29vYU5wdllXVkNBam9zUUtmSElaT2s0WDF5SVZxbVNXM1Y1R3pqZndWbVQ0R1c0ZDdWXzNUZmZwbW1fdmhhZFJlSjlvS3lB?oc=5) - Consumer Reports
-
-These headlines inform topic selection and do not replace the official guidance linked below or constitute an endorsement of a product or claim.
 
 ## Clear the filter and spray arms
 
