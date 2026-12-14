@@ -2,7 +2,7 @@ export const ADS_APP = {
   name: "Trusted Buyer Lab",
   operator:
     "Guang'an Guang'an District Xingtuo Internet Information Service Department (Individual Industrial and Commercial Household)",
-  email: "wenedasay@gmail.com",
+  email: "katnikknopinskixf676@gmail.com",
   website: "https://trustedbuyerlab.com/",
   home: "https://trustedbuyerlab.com/google-ads/",
   privacy: "https://trustedbuyerlab.com/privacy/",

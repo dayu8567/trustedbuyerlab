@@ -10,7 +10,7 @@ test("defines the required Google Ads verification identity", async () => {
   const data = await read("src/data/adsVerification.ts");
   assert.match(data, /Trusted Buyer Lab/);
   assert.match(data, /Guang'an Guang'an District Xingtuo Internet Information Service Department/);
-  assert.match(data, /wenedasay@gmail\.com/);
+  assert.match(data, /katnikknopinskixf676@gmail\.com/);
   assert.match(data, /https:\/\/www\.googleapis\.com\/auth\/adwords/);
   assert.match(data, /429532275527/);
 });
