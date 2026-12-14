@@ -6,7 +6,7 @@ import {
   requireOAuthConfig,
 } from "../_lib/oauth.js";
 
-function googleAdsHeaders(accessToken, config) {
+function googleAdsHeaders(accessToken, config, useLoginCustomerId = true) {
   const headers = {
     Authorization: `Bearer ${accessToken}`,
     "Content-Type": "application/json",
@@ -14,7 +14,7 @@ function googleAdsHeaders(accessToken, config) {
   if (config.developerToken) {
     headers["developer-token"] = config.developerToken;
   }
-  if (config.loginCustomerId) {
+  if (useLoginCustomerId && config.loginCustomerId) {
     headers["login-customer-id"] = config.loginCustomerId;
   }
   return headers;
@@ -54,29 +54,20 @@ async function listAccessibleCustomers(accessToken, config) {
   );
 }
 
-async function fetchAccountSummary(customerId, accessToken, config) {
-  const query = `SELECT customer.id, customer.descriptive_name, customer.currency_code, metrics.impressions, metrics.clicks, metrics.cost_micros, metrics.conversions FROM customer WHERE segments.date DURING LAST_7_DAYS`;
+async function searchCustomer(query, customerId, accessToken, config, useLoginCustomerId) {
   const response = await fetch(
     `https://googleads.googleapis.com/${config.apiVersion}/customers/${encodeURIComponent(customerId)}/googleAds:search`,
     {
       method: "POST",
-      headers: googleAdsHeaders(accessToken, config),
+      headers: googleAdsHeaders(accessToken, config, useLoginCustomerId),
       body: JSON.stringify({ query }),
     },
   );
   const payload = await response.json();
-  if (!response.ok) {
-    return {
-      customerId,
-      name: "",
-      currency: "",
-      impressions: 0,
-      clicks: 0,
-      cost: 0,
-      conversions: 0,
-      note: payload?.error?.message || "Report unavailable for this account.",
-    };
-  }
+  return { response, payload };
+}
+
+function summarize(payload) {
   const rows = payload.results || [];
   const first = rows[0]?.customer || {};
   const total = rows.reduce(
@@ -91,10 +82,83 @@ async function fetchAccountSummary(customerId, accessToken, config) {
     { impressions: 0, clicks: 0, cost: 0, conversions: 0 },
   );
   return {
-    customerId,
     name: first.descriptiveName || "",
     currency: first.currencyCode || "",
     ...total,
+  };
+}
+
+async function fetchAccountIdentity(customerId, accessToken, config) {
+  const query =
+    "SELECT customer.id, customer.descriptive_name, customer.currency_code FROM customer LIMIT 1";
+  const { response, payload } = await searchCustomer(
+    query,
+    customerId,
+    accessToken,
+    config,
+    false,
+  );
+  if (!response.ok) return null;
+  return summarize(payload);
+}
+
+async function fetchAccountSummary(customerId, accessToken, config) {
+  if (customerId === config.loginCustomerId) {
+    const identity = await fetchAccountIdentity(customerId, accessToken, config);
+    return {
+      customerId,
+      name: identity?.name || "",
+      currency: identity?.currency || "",
+      impressions: 0,
+      clicks: 0,
+      cost: 0,
+      conversions: 0,
+      note: "Manager account; metrics are reported at linked customer accounts.",
+    };
+  }
+
+  const metricsQuery =
+    "SELECT customer.id, customer.descriptive_name, customer.currency_code, metrics.impressions, metrics.clicks, metrics.cost_micros, metrics.conversions FROM customer WHERE segments.date DURING LAST_7_DAYS";
+  let result = await searchCustomer(
+    metricsQuery,
+    customerId,
+    accessToken,
+    config,
+    true,
+  );
+  if (!result.response.ok && config.loginCustomerId) {
+    result = await searchCustomer(
+      metricsQuery,
+      customerId,
+      accessToken,
+      config,
+      false,
+    );
+  }
+
+  if (!result.response.ok) {
+    const identity = await fetchAccountIdentity(
+      customerId,
+      accessToken,
+      config,
+    );
+    return {
+      customerId,
+      name: identity?.name || "",
+      currency: identity?.currency || "",
+      impressions: 0,
+      clicks: 0,
+      cost: 0,
+      conversions: 0,
+      note:
+        result.payload?.error?.message ||
+        "Report unavailable for this account.",
+    };
+  }
+  const summary = summarize(result.payload);
+  return {
+    customerId,
+    ...summary,
     note: "",
   };
 }
