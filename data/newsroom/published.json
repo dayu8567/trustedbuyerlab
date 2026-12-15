@@ -393,6 +393,24 @@
       "publishedAt": "2026-12-14",
       "selectionBasis": "seasonal-editorial",
       "seasonalTopic": "dishwashers"
+    },
+    {
+      "productId": "I-KS0429PU_8881078894797_47894006431949",
+      "slug": "price-watch-i-ks0429pu-8881078894797-47894006431949-2026-12-15",
+      "price": 99.99,
+      "currency": "USD",
+      "publishedAt": "2026-12-15",
+      "selectionBasis": "discount",
+      "seasonalTopic": "dishwashers"
+    },
+    {
+      "productId": "I-KS0442RD_8881078894797_47894006464717",
+      "slug": "price-watch-i-ks0442rd-8881078894797-47894006464717-2026-12-15",
+      "price": 99.99,
+      "currency": "USD",
+      "publishedAt": "2026-12-15",
+      "selectionBasis": "discount",
+      "seasonalTopic": "dishwashers"
     }
   ]
 }
