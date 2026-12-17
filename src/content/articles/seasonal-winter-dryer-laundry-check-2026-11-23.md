@@ -1,8 +1,8 @@
 ---
 title: "Winter laundry checks that keep the dryer running"
 description: "A cold-weather laundry routine for checking the dryer, clearing lint, protecting airflow, and avoiding overloaded cycles when clothes take longer to dry."
-date: "2026-11-23"
-updatedAt: "2026-11-23"
+date: "2026-12-17"
+updatedAt: "2026-12-17"
 category: "laundry"
 subcategory: "dryers"
 format: "how-to"
@@ -17,36 +17,23 @@ sources:
   - label: "DOE: Laundry and appliance energy use"
     url: "https://www.energy.gov/energysaver/laundry"
     publisher: "U.S. Department of Energy"
-  - label: "LG ELECTRONICS TENNESSEE PLANT PRODUCES 10 MILLIONTH LAUNDRY APPLIANCE - PR Newswire"
-    url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOC0wZDVmRmR5Zmd0VUNGM3VlMjRQb3NkWVVEMWMyRTJnYUdVd2gtZkxBTGx4RUlacFl1Y0JMMmdVUTA1T3RoUTBzV1BMaTRXUVZvS09wcmRGUVF5T1FTQTFvN2Z0UFNGQ3dFeVN0TUpnQ2E5aElBa09qZTlrM3VaRlIwcUNvVFZ4VC1PeUQ5RzJjRFpKWW90a3RyYlZqSVVJTENWRmJSaWJmQjdVSElUd3VjWXViOVAxWE0wQXR6bHdLdmVj?oc=5"
-    publisher: "PR Newswire"
 automation:
   model: "deterministic-seasonal-editorial"
   promptVersion: "seasonal-editorial-v1"
   contentMode: "trend-editorial"
   seasonalTopic: "dryers"
   editorialContext: "Cold weather can make indoor drying less practical and increase dryer use. Lint, overloaded drums, and blocked airflow make every winter load take longer."
-  trendScannedAt: "2026-11-23T01:34:28.518Z"
-  trendScore: 8
-  trendItemCount: 1
+  trendScannedAt: "2026-12-17T18:19:59.372Z"
+  trendScore: 0
+  trendItemCount: 0
   trendProviders: "Google News, Google Trends, Bing News"
-  trendMatchedTerms:
-    - "laundry"
 
-  generatedAt: "2026-11-23T01:34:28.518Z"
+  generatedAt: "2026-12-17T18:19:59.372Z"
 ---
 
 ## Why this matters now
 
 Cold weather can make indoor drying less practical and increase dryer use. Lint, overloaded drums, and blocked airflow make every winter load take longer.
-
-## What is driving interest now
-
-Our newsroom scan on 2026-11-23 found 1 recent item matching laundry across Google News, Google Trends, Bing News. The topic was selected because it is both seasonally relevant and present in recent coverage.
-
-- [LG ELECTRONICS TENNESSEE PLANT PRODUCES 10 MILLIONTH LAUNDRY APPLIANCE - PR Newswire](https://news.google.com/rss/articles/CBMixAFBVV95cUxOOC0wZDVmRmR5Zmd0VUNGM3VlMjRQb3NkWVVEMWMyRTJnYUdVd2gtZkxBTGx4RUlacFl1Y0JMMmdVUTA1T3RoUTBzV1BMaTRXUVZvS09wcmRGUVF5T1FTQTFvN2Z0UFNGQ3dFeVN0TUpnQ2E5aElBa09qZTlrM3VaRlIwcUNvVFZ4VC1PeUQ5RzJjRFpKWW90a3RyYlZqSVVJTENWRmJSaWJmQjdVSElUd3VjWXViOVAxWE0wQXR6bHdLdmVj?oc=5) - PR Newswire
-
-These headlines inform topic selection and do not replace the official guidance linked below or constitute an endorsement of a product or claim.
 
 ## Clean the lint path
 
