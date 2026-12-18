@@ -1,8 +1,8 @@
 ---
 title: "Space heater safety checks before colder nights"
 description: "A room-by-room safety routine for space heaters, covering cords, clearance, placement, timers, and the signs that a unit should be replaced."
-date: "2026-11-28"
-updatedAt: "2026-11-28"
+date: "2026-12-18"
+updatedAt: "2026-12-18"
 category: "air-climate"
 subcategory: "fans-heaters"
 format: "how-to"
@@ -23,12 +23,12 @@ automation:
   contentMode: "trend-editorial"
   seasonalTopic: "fans-heaters"
   editorialContext: "As overnight temperatures fall, portable heaters move into bedrooms, offices, and basements. Clearance and cord safety matter more than a high heat setting."
-  trendScannedAt: "2026-11-28T20:51:46.846Z"
+  trendScannedAt: "2026-12-18T00:25:18.482Z"
   trendScore: 0
   trendItemCount: 0
   trendProviders: "Google News, Google Trends, Bing News"
 
-  generatedAt: "2026-11-28T20:51:46.846Z"
+  generatedAt: "2026-12-18T00:25:18.482Z"
 ---
 
 ## Why this matters now
