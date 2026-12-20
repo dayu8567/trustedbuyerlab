@@ -1,8 +1,8 @@
 ---
 title: "Robot vacuum upkeep for closed-window season"
 description: "A seasonal robot vacuum maintenance routine for brushes, filters, wheels, docks, and floor clutter before homes spend more time closed up."
-date: "2026-12-01"
-updatedAt: "2026-12-01"
+date: "2026-12-20"
+updatedAt: "2026-12-20"
 category: "cleaning"
 subcategory: "robot-vacuums"
 format: "how-to"
@@ -23,12 +23,12 @@ automation:
   contentMode: "trend-editorial"
   seasonalTopic: "robot-vacuums"
   editorialContext: "More time indoors and closed windows can make everyday dust, pet hair, and tracked-in debris more noticeable. A robot vacuum needs clean brushes and stable docking to keep its routine reliable."
-  trendScannedAt: "2026-12-01T03:46:31.062Z"
+  trendScannedAt: "2026-12-20T17:42:06.615Z"
   trendScore: 0
   trendItemCount: 0
   trendProviders: "Google News, Google Trends, Bing News"
 
-  generatedAt: "2026-12-01T03:46:31.062Z"
+  generatedAt: "2026-12-20T17:42:06.615Z"
 ---
 
 ## Why this matters now
