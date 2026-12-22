@@ -1,8 +1,8 @@
 ---
 title: "Refrigerator prep for holiday food storage"
 description: "A practical pre-holiday refrigerator check covering temperature, airflow, raw-food separation, leftovers, and the signs that cold storage needs attention."
-date: "2026-12-10"
-updatedAt: "2026-12-10"
+date: "2026-12-22"
+updatedAt: "2026-12-22"
 category: "kitchen-appliances"
 subcategory: "refrigerators"
 format: "how-to"
@@ -23,12 +23,12 @@ automation:
   contentMode: "trend-editorial"
   seasonalTopic: "refrigerators"
   editorialContext: "Holiday cooking can fill the refrigerator faster than a normal week. Checking temperature, airflow, and how raw food is stored before the shopping trip is more useful than trying to reorganize an overloaded fridge at the last minute."
-  trendScannedAt: "2026-12-10T04:02:32.484Z"
+  trendScannedAt: "2026-12-22T19:53:16.055Z"
   trendScore: 0
   trendItemCount: 0
   trendProviders: "Google News, Google Trends, Bing News"
 
-  generatedAt: "2026-12-10T04:02:32.484Z"
+  generatedAt: "2026-12-22T19:53:16.055Z"
 ---
 
 ## Why this matters now
