@@ -453,6 +453,13 @@
       "publishedAt": "2026-12-22",
       "selectionBasis": "seasonal-editorial",
       "seasonalTopic": "refrigerators"
+    },
+    {
+      "productId": null,
+      "slug": "seasonal-humidifier-heating-season-check-2026-11-18",
+      "publishedAt": "2026-12-23",
+      "selectionBasis": "seasonal-editorial",
+      "seasonalTopic": "humidifiers"
     }
   ]
 }
