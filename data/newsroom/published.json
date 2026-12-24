@@ -460,6 +460,13 @@
       "publishedAt": "2026-12-23",
       "selectionBasis": "seasonal-editorial",
       "seasonalTopic": "humidifiers"
+    },
+    {
+      "productId": null,
+      "slug": "seasonal-dishwasher-holiday-loading-prep-2026-11-22",
+      "publishedAt": "2026-12-24",
+      "selectionBasis": "seasonal-editorial",
+      "seasonalTopic": "dishwashers"
     }
   ]
 }

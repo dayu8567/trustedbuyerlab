@@ -1,8 +1,8 @@
 ---
 title: "Dishwasher prep for holiday cooking and cleanup"
 description: "A pre-holiday dishwasher check covering filters, spray arms, loading habits, cycles, and the items that should stay out of the machine."
-date: "2026-12-14"
-updatedAt: "2026-12-14"
+date: "2026-12-24"
+updatedAt: "2026-12-24"
 category: "kitchen-appliances"
 subcategory: "dishwashers"
 format: "how-to"
@@ -23,12 +23,12 @@ automation:
   contentMode: "trend-editorial"
   seasonalTopic: "dishwashers"
   editorialContext: "Holiday cooking creates more dishes, serving pieces, and cookware than a normal weekday. A short check now can prevent a preventable backup during the busiest cleanup of the season."
-  trendScannedAt: "2026-12-14T04:20:44.227Z"
+  trendScannedAt: "2026-12-24T01:21:29.495Z"
   trendScore: 0
   trendItemCount: 0
   trendProviders: "Google News, Google Trends, Bing News"
 
-  generatedAt: "2026-12-14T04:20:44.227Z"
+  generatedAt: "2026-12-24T01:21:29.495Z"
 ---
 
 ## Why this matters now
