@@ -8664,6 +8664,11 @@
       "date": "2026-12-23",
       "price": 59,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 59,
+      "listPrice": null
     }
   ],
   "F6040BK_8797904470213_46086132793541": [
@@ -8829,6 +8834,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 119,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 119,
       "listPrice": null
     }
@@ -8998,6 +9008,11 @@
       "date": "2026-12-23",
       "price": 119,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 119,
+      "listPrice": null
     }
   ],
   "F2001-CONTROLLER_8049763549381_46096546988229": [
@@ -9163,6 +9178,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 59,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 59,
       "listPrice": null
     }
@@ -9332,6 +9352,11 @@
       "date": "2026-12-23",
       "price": 59,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 59,
+      "listPrice": null
     }
   ],
   "GA042-F6372_8049763549381_46208911278277": [
@@ -9497,6 +9522,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 59,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 59,
       "listPrice": null
     }
@@ -9676,6 +9706,11 @@
       "date": "2026-12-23",
       "price": 49,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 49,
+      "listPrice": null
     }
   ],
   "F6389-CONTROLLER_8122628243653_46282980851909": [
@@ -9851,6 +9886,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 59,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 59,
       "listPrice": null
     }
@@ -15678,6 +15718,11 @@
       "date": "2026-12-23",
       "price": 99,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 99,
+      "listPrice": null
     }
   ],
   "F6026GD_8782417297605_46058501767365": [
@@ -15845,6 +15890,11 @@
       "date": "2026-12-23",
       "price": 179,
       "listPrice": 249
+    },
+    {
+      "date": "2026-12-24",
+      "price": 179,
+      "listPrice": 249
     }
   ],
   "F6049_8618342351045_45744399777989": [
@@ -15997,6 +16047,11 @@
       "date": "2026-12-23",
       "price": 249,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 249,
+      "listPrice": null
     }
   ],
   "VZA01A115GD-BLE_8162043068613_45750775218373": [
@@ -16147,6 +16202,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 179.99,
+      "listPrice": 199
+    },
+    {
+      "date": "2026-12-24",
       "price": 179.99,
       "listPrice": 199
     }
@@ -16306,6 +16366,11 @@
       "date": "2026-12-23",
       "price": 49,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 49,
+      "listPrice": null
     }
   ],
   "F6387-CONTROLLER_8122628243653_45926958399685": [
@@ -16461,6 +16526,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 59,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 59,
       "listPrice": null
     }
@@ -16634,6 +16704,11 @@
       "date": "2026-12-23",
       "price": 109,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 109,
+      "listPrice": null
     }
   ],
   "VZA01A117-CONTROLLER_8766617256133_45980294119621": [
@@ -16794,6 +16869,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 49,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 49,
       "listPrice": null
     }
@@ -16958,6 +17038,11 @@
       "date": "2026-12-23",
       "price": 59,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 59,
+      "listPrice": null
     }
   ],
   "F8003BK_8778019471557_45996747980997": [
@@ -17118,6 +17203,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 449,
+      "listPrice": 699
+    },
+    {
+      "date": "2026-12-24",
       "price": 449,
       "listPrice": 699
     }
@@ -17282,6 +17372,11 @@
       "date": "2026-12-23",
       "price": 449,
       "listPrice": 699
+    },
+    {
+      "date": "2026-12-24",
+      "price": 449,
+      "listPrice": 699
     }
   ],
   "F6046_8778017800389_46002024022213": [
@@ -17442,6 +17537,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 139,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 139,
       "listPrice": null
     }
@@ -17758,6 +17858,11 @@
       "date": "2026-12-23",
       "price": 159,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 159,
+      "listPrice": null
     }
   ],
   "F6005-CONTROLLER_8122628243653_46027905958085": [
@@ -17918,6 +18023,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 59,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 59,
       "listPrice": null
     }
@@ -18082,6 +18192,11 @@
       "date": "2026-12-23",
       "price": 59,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 59,
+      "listPrice": null
     }
   ],
   "F8012WH_8796031582405_46054200606917": [
@@ -18242,6 +18357,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 199,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 199,
       "listPrice": null
     }
@@ -18411,6 +18531,11 @@
       "date": "2026-12-23",
       "price": 169,
       "listPrice": 249
+    },
+    {
+      "date": "2026-12-24",
+      "price": 169,
+      "listPrice": 249
     }
   ],
   "VZA01A117C_8763394621637_45945383616709": [
@@ -18571,6 +18696,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 99,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 99,
       "listPrice": null
     }
@@ -18735,6 +18865,11 @@
       "date": "2026-12-23",
       "price": 99,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 99,
+      "listPrice": null
     }
   ],
   "BBF3020_8757867446469_45955821207749": [
@@ -18897,6 +19032,11 @@
       "date": "2026-12-23",
       "price": 119,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 119,
+      "listPrice": null
     }
   ],
   "F6048_8618342547653_45744436412613": [
@@ -19052,6 +19192,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 299,
+      "listPrice": 369
+    },
+    {
+      "date": "2026-12-24",
       "price": 299,
       "listPrice": 369
     }
@@ -19211,6 +19356,11 @@
       "date": "2026-12-23",
       "price": 159.99,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 159.99,
+      "listPrice": null
     }
   ],
   "F6048WH_8618342547653_45744436379845": [
@@ -19366,6 +19516,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 299,
+      "listPrice": 369
+    },
+    {
+      "date": "2026-12-24",
       "price": 299,
       "listPrice": 369
     }
@@ -19528,6 +19683,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 99,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 99,
       "listPrice": null
     }
@@ -19697,6 +19857,11 @@
       "date": "2026-12-23",
       "price": 109,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 109,
+      "listPrice": null
     }
   ],
   "VZA01A125WH_8763399864517_45945403211973": [
@@ -19864,6 +20029,11 @@
       "date": "2026-12-23",
       "price": 109,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 109,
+      "listPrice": null
     }
   ],
   "BBF3024_8757047165125_45929948545221": [
@@ -20019,6 +20189,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 119,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 119,
       "listPrice": null
     }
@@ -20188,6 +20363,11 @@
       "date": "2026-12-23",
       "price": 119,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 119,
+      "listPrice": null
     }
   ],
   "BBF3021_8757868232901_45957944639685": [
@@ -20353,6 +20533,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 99,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 99,
       "listPrice": null
     }
@@ -20522,6 +20707,11 @@
       "date": "2026-12-23",
       "price": 149,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 149,
+      "listPrice": null
     }
   ],
   "VZA01A125GD_8763399864517_45945403146437": [
@@ -20627,6 +20817,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 109,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 109,
       "listPrice": null
     }
@@ -20913,6 +21108,11 @@
       "date": "2026-12-23",
       "price": 49,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 49,
+      "listPrice": null
     }
   ],
   "F8006-CONTROLLER_8533185003717_45500410593477": [
@@ -21058,6 +21258,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 49,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 49,
       "listPrice": null
     }
@@ -21207,6 +21412,11 @@
       "date": "2026-12-23",
       "price": 239,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 239,
+      "listPrice": null
     }
   ],
   "F6363-CONTROLLER_8423625556165_45519790768325": [
@@ -21352,6 +21562,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 49,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 49,
       "listPrice": null
     }
@@ -21501,6 +21716,11 @@
       "date": "2026-12-23",
       "price": 49,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 49,
+      "listPrice": null
     }
   ],
   "GA059-VZA01A121_8430570471621_45584442425541": [
@@ -21646,6 +21866,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 49,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 49,
       "listPrice": null
     }
@@ -21795,6 +22020,11 @@
       "date": "2026-12-23",
       "price": 49,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 49,
+      "listPrice": null
     }
   ],
   "F6036_8550831554757_45584952885445": [
@@ -21940,6 +22170,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 119,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 119,
       "listPrice": null
     }
@@ -22089,6 +22324,11 @@
       "date": "2026-12-23",
       "price": 59,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 59,
+      "listPrice": null
     }
   ],
   "F6032_8525153042629_45486931640517": [
@@ -22234,6 +22474,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 359,
+      "listPrice": 599
+    },
+    {
+      "date": "2026-12-24",
       "price": 359,
       "listPrice": 599
     }
@@ -22505,6 +22750,11 @@
       "date": "2026-12-23",
       "price": 249,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 249,
+      "listPrice": null
     }
   ],
   "F3013_8518800900293_45428453900485": [
@@ -22650,6 +22900,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 199,
+      "listPrice": 359
+    },
+    {
+      "date": "2026-12-24",
       "price": 199,
       "listPrice": 359
     }
@@ -22799,6 +23054,11 @@
       "date": "2026-12-23",
       "price": 169,
       "listPrice": 399
+    },
+    {
+      "date": "2026-12-24",
+      "price": 169,
+      "listPrice": 399
     }
   ],
   "F6037S_8517507940549_45417539895493": [
@@ -22946,6 +23206,11 @@
       "date": "2026-12-23",
       "price": 139,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 139,
+      "listPrice": null
     }
   ],
   "VZA01W109AGD-BLE_8507614003397_45365748760773": [
@@ -23046,6 +23311,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 109,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 109,
       "listPrice": null
     }
@@ -27166,6 +27436,11 @@
       "date": "2026-12-23",
       "price": 169,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 169,
+      "listPrice": null
     }
   ],
   "F3015BK_8545885552837_45606282526917": [
@@ -27316,6 +27591,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 169,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 169,
       "listPrice": null
     }
@@ -27480,6 +27760,11 @@
       "date": "2026-12-23",
       "price": 99,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
+      "price": 99,
+      "listPrice": null
     }
   ],
   "F8012_8796031582405_46054200541381": [
@@ -27640,6 +27925,11 @@
     },
     {
       "date": "2026-12-23",
+      "price": 199,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-24",
       "price": 199,
       "listPrice": null
     }
