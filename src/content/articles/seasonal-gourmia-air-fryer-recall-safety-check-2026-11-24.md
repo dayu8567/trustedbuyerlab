@@ -1,8 +1,8 @@
 ---
 title: "Gourmia air fryer oven recall: safety checks for owners"
 description: "How to identify the recalled Gourmia 9-slice digital air fryer oven, stop using an affected unit, and find the official recall instructions."
-date: "2026-12-09"
-updatedAt: "2026-12-09"
+date: "2026-12-25"
+updatedAt: "2026-12-25"
 category: "kitchen-appliances"
 subcategory: "air-fryers"
 format: "how-to"
@@ -17,23 +17,28 @@ sources:
   - label: "CPSC: Gourmia recalls 9-slice digital air fryer ovens due to burn hazard"
     url: "https://www.cpsc.gov/Recalls/2027/Gourmia-Recalls-9-Slice-Digital-Air-Fryer-Ovens-Due-to-Burn-Hazard"
     publisher: "U.S. Consumer Product Safety Commission"
-  - label: "Gourmia Recalls 175,951 Air Fryer Ovens Sold at Target for About $150 After 57 Reports of Doors Closing and 40 Burn Incidents - NewsBreak: Local News & Alerts"
-    url: "https://news.google.com/rss/articles/CBMimgJBVV95cUxPXzRVTWNaYTlaVEZ4aWlfNUpvVmtxUkJmUllIXzE1UUY4Uk5RSy1qc1NMQmJsVTllMlREd0Y3d3htUmdOWHNEMXNCLUNRd3Z5TFFLUmRaWjRaZWRONDFUY0pMbnA3dC10MHNvY3NtN1pCbnlVY3lJTmNjMVFTd0ZWYV9yeWwwTWpBT2VUMnRVNk83RXEwYnlsRlhnVDdhLXM5YXhyR01uazJsbGtWRVFRVFJDMUhvMXdENHpRa19naWlVN1NIZC1MUjk0aVd1dDBTN1JXalRqQXpTMDZfZlBhUXNMX01TWXNYRzFVSHNweFc5U1QxaHZXVVFUNlZnYW0tTHBlVUY3b0tPSVdDbmtvekF1S0pMcXJMRkE?oc=5"
-    publisher: "NewsBreak: Local News & Alerts"
+  - label: "Gourmia Air Fryer Recall Lawsuit Investigation: Owed a Refund? - ClassAction.org"
+    url: "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uNDZ4WGhVVmNhOXFnUXEzWDRKYlRHc2NfSGF4d09paElCMUV2SkZvYUVrUVNLZTJhZzJxa1JJZGY4aDlCUjI3cEhlT2J2dmEyd1hxTFkySzRzVnd0T0xKMmUwLTJNNklVYXFhWA?oc=5"
+    publisher: "ClassAction.org"
+  - label: "Tristar Power Quick Pot Pressure Cooker Burn Hazard: No Recall - openclassactions.com"
+    url: "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOWVrbFBaem1sZjY4UXROMlEteExpM3M2dHl2R3lpaEVra0w4bmV2SWFncUJINWJOTWIzc0NRdG9WanVzNjJMaHdubHFkbndIck5tMUVLcWN4ZjVPenZoSW1XN0FJdHhCWmhDOUF4MVdWaW9OUEkwQUhMeDI0YlAxT29ZSnRSZmZHWGpLT1FjSWFPQQ?oc=5"
+    publisher: "openclassactions.com"
 automation:
   model: "deterministic-seasonal-editorial"
   promptVersion: "seasonal-editorial-v1"
   contentMode: "trend-editorial"
   seasonalTopic: "air-fryers"
   editorialContext: "Recent national coverage has focused on a Gourmia air fryer oven recall tied to a burn hazard. The official CPSC notice identifies a specific model and UPC, so owners should check the label instead of assuming every air fryer is affected."
-  trendScannedAt: "2026-12-09T00:00:02.854Z"
-  trendScore: 10
-  trendItemCount: 1
+  trendScannedAt: "2026-12-25T01:13:50.130Z"
+  trendScore: 19
+  trendItemCount: 2
   trendProviders: "Google News, Google Trends, Bing News"
   trendMatchedTerms:
+    - "burn hazard"
+    - "air fryer recall"
     - "Gourmia"
 
-  generatedAt: "2026-12-09T00:00:02.854Z"
+  generatedAt: "2026-12-25T01:13:50.130Z"
 ---
 
 ## Why this matters now
@@ -42,9 +47,10 @@ Recent national coverage has focused on a Gourmia air fryer oven recall tied to 
 
 ## What is driving interest now
 
-Our newsroom scan on 2026-12-09 found 1 recent item matching Gourmia across Google News, Google Trends, Bing News. The topic was selected because it is both seasonally relevant and present in recent coverage.
+Our newsroom scan on 2026-12-25 found 2 recent items matching burn hazard, air fryer recall, Gourmia across Google News, Google Trends, Bing News. The topic was selected because it is both seasonally relevant and present in recent coverage.
 
-- [Gourmia Recalls 175,951 Air Fryer Ovens Sold at Target for About $150 After 57 Reports of Doors Closing and 40 Burn Incidents - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMimgJBVV95cUxPXzRVTWNaYTlaVEZ4aWlfNUpvVmtxUkJmUllIXzE1UUY4Uk5RSy1qc1NMQmJsVTllMlREd0Y3d3htUmdOWHNEMXNCLUNRd3Z5TFFLUmRaWjRaZWRONDFUY0pMbnA3dC10MHNvY3NtN1pCbnlVY3lJTmNjMVFTd0ZWYV9yeWwwTWpBT2VUMnRVNk83RXEwYnlsRlhnVDdhLXM5YXhyR01uazJsbGtWRVFRVFJDMUhvMXdENHpRa19naWlVN1NIZC1MUjk0aVd1dDBTN1JXalRqQXpTMDZfZlBhUXNMX01TWXNYRzFVSHNweFc5U1QxaHZXVVFUNlZnYW0tTHBlVUY3b0tPSVdDbmtvekF1S0pMcXJMRkE?oc=5) - NewsBreak: Local News & Alerts
+- [Gourmia Air Fryer Recall Lawsuit Investigation: Owed a Refund? - ClassAction.org](https://news.google.com/rss/articles/CBMibEFVX3lxTE5uNDZ4WGhVVmNhOXFnUXEzWDRKYlRHc2NfSGF4d09paElCMUV2SkZvYUVrUVNLZTJhZzJxa1JJZGY4aDlCUjI3cEhlT2J2dmEyd1hxTFkySzRzVnd0T0xKMmUwLTJNNklVYXFhWA?oc=5) - ClassAction.org
+- [Tristar Power Quick Pot Pressure Cooker Burn Hazard: No Recall - openclassactions.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOOWVrbFBaem1sZjY4UXROMlEteExpM3M2dHl2R3lpaEVra0w4bmV2SWFncUJINWJOTWIzc0NRdG9WanVzNjJMaHdubHFkbndIck5tMUVLcWN4ZjVPenZoSW1XN0FJdHhCWmhDOUF4MVdWaW9OUEkwQUhMeDI0YlAxT29ZSnRSZmZHWGpLT1FjSWFPQQ?oc=5) - openclassactions.com
 
 These headlines inform topic selection and do not replace the official guidance linked below or constitute an endorsement of a product or claim.
 
