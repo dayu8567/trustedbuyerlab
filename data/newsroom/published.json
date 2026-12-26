@@ -474,6 +474,13 @@
       "publishedAt": "2026-12-25",
       "selectionBasis": "seasonal-editorial",
       "seasonalTopic": "air-fryers"
+    },
+    {
+      "productId": null,
+      "slug": "seasonal-winter-dryer-laundry-check-2026-11-23",
+      "publishedAt": "2026-12-26",
+      "selectionBasis": "seasonal-editorial",
+      "seasonalTopic": "dryers"
     }
   ]
 }

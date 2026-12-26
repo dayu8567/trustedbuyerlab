@@ -1,8 +1,8 @@
 ---
 title: "Winter laundry checks that keep the dryer running"
 description: "A cold-weather laundry routine for checking the dryer, clearing lint, protecting airflow, and avoiding overloaded cycles when clothes take longer to dry."
-date: "2026-12-17"
-updatedAt: "2026-12-17"
+date: "2026-12-26"
+updatedAt: "2026-12-26"
 category: "laundry"
 subcategory: "dryers"
 format: "how-to"
@@ -23,12 +23,12 @@ automation:
   contentMode: "trend-editorial"
   seasonalTopic: "dryers"
   editorialContext: "Cold weather can make indoor drying less practical and increase dryer use. Lint, overloaded drums, and blocked airflow make every winter load take longer."
-  trendScannedAt: "2026-12-17T18:19:59.372Z"
+  trendScannedAt: "2026-12-26T01:03:47.336Z"
   trendScore: 0
   trendItemCount: 0
   trendProviders: "Google News, Google Trends, Bing News"
 
-  generatedAt: "2026-12-17T18:19:59.372Z"
+  generatedAt: "2026-12-26T01:03:47.336Z"
 ---
 
 ## Why this matters now
