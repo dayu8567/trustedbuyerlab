@@ -1,8 +1,8 @@
 ---
 title: "Winter laundry checks that keep the dryer running"
 description: "A cold-weather laundry routine for checking the dryer, clearing lint, protecting airflow, and avoiding overloaded cycles when clothes take longer to dry."
-date: "2026-12-26"
-updatedAt: "2026-12-26"
+date: "2026-12-27"
+updatedAt: "2026-12-27"
 category: "laundry"
 subcategory: "dryers"
 format: "how-to"
@@ -17,23 +17,36 @@ sources:
   - label: "DOE: Laundry and appliance energy use"
     url: "https://www.energy.gov/energysaver/laundry"
     publisher: "U.S. Department of Energy"
+  - label: "Comprehensive Kitchen and Laundry Appliance Repair in the Spokane and North Idaho Area - NewsBreak: Local News & Alerts"
+    url: "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWExIX0haVEJ4cTU1MV9lVm8tem1LWk5OUHNEeVJVN3RGOW9veHR6QXlYS2FWTmRMeU1jMUtyMzkxWnNvYkVGTzJzZDFEUEhfZWhBdkI1MDRkYllzbWRqVjlJQUVhRXRuOEJMVS1SNUxmUTI2M3FsZkZ6bktqX2hFb1dOSU0tb2N2UkZNMlN5Umgyd0pVY2VBZTVoemtNSGhHNDhhdXBBXzN0SGhBOXdsUENzaTk4ZDFmbzFrNnNwaUZYTE15X1RLaUJ6aWFOQ3MxX3hpUFN2WXpwQ0dZeDBQYjRNdzRWVmRn?oc=5"
+    publisher: "NewsBreak: Local News & Alerts"
 automation:
   model: "deterministic-seasonal-editorial"
   promptVersion: "seasonal-editorial-v1"
   contentMode: "trend-editorial"
   seasonalTopic: "dryers"
   editorialContext: "Cold weather can make indoor drying less practical and increase dryer use. Lint, overloaded drums, and blocked airflow make every winter load take longer."
-  trendScannedAt: "2026-12-26T01:03:47.336Z"
-  trendScore: 0
-  trendItemCount: 0
+  trendScannedAt: "2026-12-27T00:35:33.345Z"
+  trendScore: 10
+  trendItemCount: 1
   trendProviders: "Google News, Google Trends, Bing News"
+  trendMatchedTerms:
+    - "laundry"
 
-  generatedAt: "2026-12-26T01:03:47.336Z"
+  generatedAt: "2026-12-27T00:35:33.345Z"
 ---
 
 ## Why this matters now
 
 Cold weather can make indoor drying less practical and increase dryer use. Lint, overloaded drums, and blocked airflow make every winter load take longer.
+
+## What is driving interest now
+
+Our newsroom scan on 2026-12-27 found 1 recent item matching laundry across Google News, Google Trends, Bing News. The topic was selected because it is both seasonally relevant and present in recent coverage.
+
+- [Comprehensive Kitchen and Laundry Appliance Repair in the Spokane and North Idaho Area - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWExIX0haVEJ4cTU1MV9lVm8tem1LWk5OUHNEeVJVN3RGOW9veHR6QXlYS2FWTmRMeU1jMUtyMzkxWnNvYkVGTzJzZDFEUEhfZWhBdkI1MDRkYllzbWRqVjlJQUVhRXRuOEJMVS1SNUxmUTI2M3FsZkZ6bktqX2hFb1dOSU0tb2N2UkZNMlN5Umgyd0pVY2VBZTVoemtNSGhHNDhhdXBBXzN0SGhBOXdsUENzaTk4ZDFmbzFrNnNwaUZYTE15X1RLaUJ6aWFOQ3MxX3hpUFN2WXpwQ0dZeDBQYjRNdzRWVmRn?oc=5) - NewsBreak: Local News & Alerts
+
+These headlines inform topic selection and do not replace the official guidance linked below or constitute an endorsement of a product or claim.
 
 ## Clean the lint path
 
