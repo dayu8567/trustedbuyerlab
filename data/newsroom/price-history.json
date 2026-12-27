@@ -23897,6 +23897,11 @@
       "date": "2026-12-25",
       "price": 119,
       "listPrice": null
+    },
+    {
+      "date": "2026-12-27",
+      "price": 119,
+      "listPrice": null
     }
   ],
   "GA042-F8305_8049763549381_45601789116613": [
@@ -24052,6 +24057,11 @@
     },
     {
       "date": "2026-12-25",
+      "price": 59,
+      "listPrice": null
+    },
+    {
+      "date": "2026-12-27",
       "price": 59,
       "listPrice": null
     }
