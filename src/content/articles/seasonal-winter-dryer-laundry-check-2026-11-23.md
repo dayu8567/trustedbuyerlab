@@ -1,8 +1,8 @@
 ---
 title: "Winter laundry checks that keep the dryer running"
 description: "A cold-weather laundry routine for checking the dryer, clearing lint, protecting airflow, and avoiding overloaded cycles when clothes take longer to dry."
-date: "2026-12-27"
-updatedAt: "2026-12-27"
+date: "2026-12-28"
+updatedAt: "2026-12-28"
 category: "laundry"
 subcategory: "dryers"
 format: "how-to"
@@ -26,14 +26,14 @@ automation:
   contentMode: "trend-editorial"
   seasonalTopic: "dryers"
   editorialContext: "Cold weather can make indoor drying less practical and increase dryer use. Lint, overloaded drums, and blocked airflow make every winter load take longer."
-  trendScannedAt: "2026-12-27T00:35:33.345Z"
-  trendScore: 10
+  trendScannedAt: "2026-12-28T00:56:09.923Z"
+  trendScore: 9
   trendItemCount: 1
   trendProviders: "Google News, Google Trends, Bing News"
   trendMatchedTerms:
     - "laundry"
 
-  generatedAt: "2026-12-27T00:35:33.345Z"
+  generatedAt: "2026-12-28T00:56:09.923Z"
 ---
 
 ## Why this matters now
@@ -42,7 +42,7 @@ Cold weather can make indoor drying less practical and increase dryer use. Lint,
 
 ## What is driving interest now
 
-Our newsroom scan on 2026-12-27 found 1 recent item matching laundry across Google News, Google Trends, Bing News. The topic was selected because it is both seasonally relevant and present in recent coverage.
+Our newsroom scan on 2026-12-28 found 1 recent item matching laundry across Google News, Google Trends, Bing News. The topic was selected because it is both seasonally relevant and present in recent coverage.
 
 - [Comprehensive Kitchen and Laundry Appliance Repair in the Spokane and North Idaho Area - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWExIX0haVEJ4cTU1MV9lVm8tem1LWk5OUHNEeVJVN3RGOW9veHR6QXlYS2FWTmRMeU1jMUtyMzkxWnNvYkVGTzJzZDFEUEhfZWhBdkI1MDRkYllzbWRqVjlJQUVhRXRuOEJMVS1SNUxmUTI2M3FsZkZ6bktqX2hFb1dOSU0tb2N2UkZNMlN5Umgyd0pVY2VBZTVoemtNSGhHNDhhdXBBXzN0SGhBOXdsUENzaTk4ZDFmbzFrNnNwaUZYTE15X1RLaUJ6aWFOQ3MxX3hpUFN2WXpwQ0dZeDBQYjRNdzRWVmRn?oc=5) - NewsBreak: Local News & Alerts
 
