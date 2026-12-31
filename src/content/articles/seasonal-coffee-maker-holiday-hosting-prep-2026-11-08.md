@@ -1,8 +1,8 @@
 ---
 title: "Coffee maker care before holiday hosting"
 description: "A simple pre-hosting routine for checking a coffee maker, cleaning removable parts, testing the brew cycle, and avoiding surprises with a full house."
-date: "2026-12-19"
-updatedAt: "2026-12-19"
+date: "2026-12-31"
+updatedAt: "2026-12-31"
 category: "kitchen-appliances"
 subcategory: "coffee-makers"
 format: "how-to"
@@ -21,12 +21,12 @@ automation:
   contentMode: "trend-editorial"
   seasonalTopic: "coffee-makers"
   editorialContext: "Cooler weather and holiday hosting often mean brewing more coffee than usual. A basic check before guests arrive is easier than troubleshooting a full machine during breakfast."
-  trendScannedAt: "2026-12-19T00:21:13.960Z"
+  trendScannedAt: "2026-12-31T01:38:31.188Z"
   trendScore: 0
   trendItemCount: 0
-  trendProviders: "Google Trends, Bing News"
+  trendProviders: "Google News, Google Trends, Bing News"
 
-  generatedAt: "2026-12-19T00:21:13.960Z"
+  generatedAt: "2026-12-31T01:38:31.188Z"
 ---
 
 ## Why this matters now
